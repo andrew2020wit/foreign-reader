@@ -16,6 +16,10 @@ There are related projects to convert some dictionary into json-format.
 
 ![book](imgs/book.png)
 
+## See also: json-book-creator
+
+[https://github.com/andrew2020wit/af-json-book-creator](https://github.com/andrew2020wit/af-json-book-creator)
+
 ## Books
 
 You have to create your own books from txt-file, or epub-file.

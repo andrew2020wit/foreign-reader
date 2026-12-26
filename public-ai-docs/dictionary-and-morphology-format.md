@@ -23,7 +23,8 @@ TypeScript types: [dictionary.interface.ts](../dictionary/dictionary.interface.t
 ## How the app finds a word
 
 1. The word is trimmed and changed to lower case. Letters with accents are written as one character (Unicode NFC), so `é` from any book is the same.
-2. If the dictionary has exactly this term, its article is shown.
+2. If the dictionary has exactly this term, its article is shown. The apostrophes `'`, `’` and `ʼ` are equal here, in the irregular forms and in the
+   rules: *don’t* from a book finds the term *don't*. A term with the same apostrophe as in the book goes first.
 3. The app also looks for base forms: first in the irregular forms, then by the rules, in their order. Only the forms that the dictionary has as terms
    count.
 4. If there is no exact term, the article of the first base form is shown. All other base forms are listed under "See also".
@@ -131,6 +132,7 @@ not imported, and a message names the term. A missing field or `null` does not s
 - Terms that differ only in case or in spaces at the ends (`Polish` and `polish`) are joined into one with the articles
   of both, in the order of the file.
 - Accents are not removed: `lápiz` and `lapiz` are different terms. Write them in the Unicode form NFC, as most books do.
+- The apostrophe can be any: `'`, `’` or `ʼ`. Do not add the same term with another one.
 - Do not add regular forms as separate terms, that is the work of the morphology.
 - Write big dictionaries with a script, not by hand. Read them with a script too: the English one takes 19 MB.
 - Check the licence of the source before the dictionary is shared.
@@ -197,6 +199,7 @@ A rule works if the word has exactly `pattern` at the place `index`. Then `patte
 - For an ending, `index` is minus the length of `pattern`: `"ces"` → `-3`. *lápices* → *lápiz*.
 - For a beginning, `index` is `0`: `{ "index": 0, "pattern": "un", "replace": "" }` gives *happy* from *unhappy*.
 - Write `pattern` and `replace` in lower case: the word is already in lower case and in Unicode NFC, and the rules are not changed at the import.
+- One rule is enough for all apostrophes: `"'s"` works for *dog’s* too.
 - Nothing can be added after the last letter with an empty `pattern`. Replace the ending instead: `"o"` → `"or"`.
 - A rule can be wide: a result that is not in the dictionary is dropped. But a result that is there by chance is shown.
 - **The order matters**: the first result that the dictionary has is shown, the others go to "See also". Put special and long endings before the short ones.

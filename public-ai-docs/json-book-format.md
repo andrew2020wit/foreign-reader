@@ -169,6 +169,7 @@ the import.
 - Split a paragraph into sentences at `.`, `!`, `?` and `…`. A long sentence can also be split at `;` or `:`.
 - Do not split after abbreviations and initials: `Mr. Smith`, `e.g. this`, `J. R. R. Tolkien`.
 - Keep the closing quotation mark or bracket with its sentence.
+- Do not split after a quotation mark or an apostrophe inside a sentence: `He said “yes” and left.`, `My parents’ house is big.`
 - Keep the original text as it is: do not correct, shorten or leave out anything unless the user asks for it.
 
 ## How to create a book

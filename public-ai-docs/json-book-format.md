@@ -81,6 +81,9 @@ Top level:
 | `images` | No | Images between paragraphs |
 | `position` | No | Paragraph where the user stopped reading. Leave it out in a new book |
 
+A book with a wrong type in `title`, `headers`, `markedItems` or `translation` is refused, and the message names the field and the place of the wrong
+value: `headers[2]`, `translation["1-0"]`. In older files the last three can be missing or `null`: the app takes them as empty.
+
 Other fields, for example `description` in older files, are ignored and are lost when the app exports the book.
 
 ### Languages
@@ -111,19 +114,21 @@ The key is `"<paragraph id>-<index of the sentence in text>"`, both from zero: `
 - Leave out the key of a sentence that has no translation. The book can have no translation at all: the app shows a link to an online
   translator in place of a missing sentence.
 - A key without a sentence is not shown anywhere.
+- Every value must be a string. A file with `null` or a number under a key is refused.
 
 ### `headers`
 
 Array of `{ "id": number, "text": string }`, where `id` is the paragraph where the chapter starts.
 
+- Both fields are required in every header. A file with a header without one of them or with an `id` like `"0"` is refused.
 - Sort them by `id`. One paragraph can have only one header.
 - The text of the header is shown above its paragraph and in the menu. It is not a part of `content`: it cannot be clicked and has no
   translation. So keep the title of the chapter as a usual paragraph too, and point the header to it, as in the example.
 
 ### `markedItems`
 
-Paragraph ids, sorted, without repetitions. These are bookmarks that the user makes while reading. Write `[]` in a new book and keep them when you edit an
-existing one.
+Paragraph ids as numbers (a file with other values is refused), sorted, without repetitions. These are bookmarks that the user makes while
+reading. Write `[]` in a new book and keep them when you edit an existing one.
 
 ### `images`
 
@@ -235,8 +240,20 @@ book.content.forEach(({ id, text }, index) => {
 const translation = book.translation ?? {};
 const isParagraph = (id) => Number.isInteger(id) && id >= 0 && id < book.content.length;
 const isSorted = (ids) => ids.every((id, index) => index === 0 || ids[index - 1] < id);
-const headerIds = (book.headers ?? []).map(({ id }) => id);
-const markedItems = book.markedItems ?? [];
+const getArray = (name) => {
+  check(Array.isArray(book[name] ?? []), `${name} is not an array`);
+
+  return Array.isArray(book[name]) ? book[name] : [];
+};
+const headers = getArray('headers');
+const headerIds = headers.map((header) => header?.id);
+const markedItems = getArray('markedItems');
+
+check(typeof translation === 'object' && !Array.isArray(translation), 'translation is not an object');
+check(
+  headers.every((header) => typeof header?.text === 'string'),
+  'headers: text is not a string',
+);
 
 for (const [key, text] of Object.entries(translation)) {
   check(sentenceKeys.has(key), `translation["${key}"]: there is no such sentence`);
@@ -257,7 +274,7 @@ for (const { id, images } of book.images ?? []) {
   );
 }
 
-const translatedCount = [...sentenceKeys].filter((key) => translation[key]?.trim()).length;
+const translatedCount = [...sentenceKeys].filter((key) => String(translation[key] ?? '').trim()).length;
 
 console.log(`Paragraphs: ${book.content.length}, sentences: ${sentenceKeys.size}, translated: ${translatedCount}`);
 console.log(problems.length ? problems.slice(0, 50).join('\n') : 'No problems');

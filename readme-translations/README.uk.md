@@ -7,7 +7,7 @@
 Найкращий вебзастосунок для читання книжок іноземною мовою. З опціональним перекладом кожного речення та вбудованим словником.
 Безкоштовний для особистого користування.
 
-**[Відкрити Foreign Reader](https://andrew2020wit.github.io/foreign-reader/)** | [Відеогід](https://andrew2020wit.github.io/foreign-reader/assets/guide/foreign-reader-guide.mp4) | [Історія змін](../changelog.md)
+**[Відкрити Foreign Reader](https://andrew2020wit.github.io/foreign-reader/)** | [Відеогід](https://andrew2020wit.github.io/foreign-reader/assets/guide/foreign-reader-guide.mp4) ([YouTube](https://www.youtube.com/watch?v=ZqPU60VUkP4)) | [Історія змін](../changelog.md)
 
 ![Книжка з перекладом речення та словником](../imgs/book.jpg)
 

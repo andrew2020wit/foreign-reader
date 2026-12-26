@@ -7,7 +7,7 @@
 La mejor aplicación web para leer libros en un idioma extranjero. Con traducción opcional de cada frase y un diccionario integrado.
 Es gratuita para uso personal.
 
-**[Abrir Foreign Reader](https://andrew2020wit.github.io/foreign-reader/)** | [Videoguía](https://andrew2020wit.github.io/foreign-reader/assets/guide/foreign-reader-guide.mp4) | [Historial de cambios](../changelog.md)
+**[Abrir Foreign Reader](https://andrew2020wit.github.io/foreign-reader/)** | [Videoguía](https://andrew2020wit.github.io/foreign-reader/assets/guide/foreign-reader-guide.mp4) ([YouTube](https://www.youtube.com/watch?v=ZqPU60VUkP4)) | [Historial de cambios](../changelog.md)
 
 ![Un libro con la traducción de una frase y el diccionario](../imgs/book.jpg)
 

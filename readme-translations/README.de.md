@@ -7,7 +7,7 @@
 Die beste Web-App zum Lesen von Büchern in einer Fremdsprache. Mit optionaler Übersetzung jedes Satzes und integriertem Wörterbuch.
 Für den persönlichen Gebrauch ist sie kostenlos.
 
-**[Foreign Reader öffnen](https://andrew2020wit.github.io/foreign-reader/)** | [Videoanleitung](https://andrew2020wit.github.io/foreign-reader/assets/guide/foreign-reader-guide.mp4) | [Änderungsverlauf](../changelog.md)
+**[Foreign Reader öffnen](https://andrew2020wit.github.io/foreign-reader/)** | [Videoanleitung](https://andrew2020wit.github.io/foreign-reader/assets/guide/foreign-reader-guide.mp4) ([YouTube](https://www.youtube.com/watch?v=ZqPU60VUkP4)) | [Änderungsverlauf](../changelog.md)
 
 ![Ein Buch mit der Übersetzung eines Satzes und dem Wörterbuch](../imgs/book.jpg)
 

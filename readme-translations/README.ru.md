@@ -7,7 +7,7 @@
 Лучшее веб-приложение для чтения книг на иностранном языке. С опциональным переводом каждого предложения и встроенным словарём.
 Бесплатно для личного использования.
 
-**[Открыть Foreign Reader](https://andrew2020wit.github.io/foreign-reader/)** | [Видеогид](https://andrew2020wit.github.io/foreign-reader/assets/guide/foreign-reader-guide.mp4) | [История изменений](../changelog.md)
+**[Открыть Foreign Reader](https://andrew2020wit.github.io/foreign-reader/)** | [Видеогид](https://andrew2020wit.github.io/foreign-reader/assets/guide/foreign-reader-guide.mp4) ([YouTube](https://www.youtube.com/watch?v=ZqPU60VUkP4)) | [История изменений](../changelog.md)
 
 ![Книга с переводом предложения и словарём](../imgs/book.jpg)
 

@@ -1,173 +1,141 @@
-# Foreign Reader - the web-application to read foreign books and learn languages.
+# Foreign Reader
 
-[https://andrew2020wit.github.io/foreign-reader/](https://andrew2020wit.github.io/foreign-reader/)
+**English** | [Русский](readme-translations/README.ru.md) | [Українська](readme-translations/README.uk.md) | [Deutsch](readme-translations/README.de.md) | [Français](readme-translations/README.fr.md) | [Español](readme-translations/README.es.md)
 
-[https://youtu.be/A9d6I1Und40](https://youtu.be/A9d6I1Und40)
+A web application for reading books in a foreign language, with a translation of every sentence and a dictionary at hand. It is free for
+personal use.
 
-## Intro
+**[Open Foreign Reader](https://andrew2020wit.github.io/foreign-reader/)** | [Video](https://youtu.be/A9d6I1Und40) (an older version) | [Changelog](changelog.md)
 
-Foreign Reader is a simple book reader with built-in dictionary and translation functionality.
+![A book with the translation of a sentence and the dictionary](imgs/book.jpg)
 
-It stores all data locally, so you can use it without Internet.
+- Click a sentence to see its translation, and a word to see it in the dictionary.
+- There is nothing to register: your books, bookmarks and settings are kept only in your browser.
+- After the first visit it works without the Internet.
+- It works on computers, tablets and phones, and stays fast with very big books.
 
-It's optimized for very big books.
+## Quick start
 
-There are related projects to convert some dictionary into json-format.
+1. Open [Foreign Reader](https://andrew2020wit.github.io/foreign-reader/).
+2. At the first start the app downloads an English dictionary (about 4 MB) and offers several English books with a Russian translation.
+   You can cancel both, then the app offers them again at the next start.
+3. Open a book and click any sentence.
 
-![book](imgs/book.png)
-
-## See also: json-book-creator
-
-[https://github.com/andrew2020wit/af-json-book-creator](https://github.com/andrew2020wit/af-json-book-creator)
+To have it as a separate application, use "Install" or "Add to Home screen" in the menu of your browser.
 
 ## Books
 
-You have to create your own books from txt-file, or epub-file.
+"Import book" on the home page opens one or several files at once:
 
-But, to try this application, you can also take books from here:
+| Format | What you get |
+| --- | --- |
+| `.txt` | The text. The encoding is detected automatically |
+| `.epub` | The text and the table of contents, without images |
+| `.fb2` | The text with notes and the titles of chapters, without images |
+| `.book.json` | A book of Foreign Reader: the text, headers, bookmarks and translation |
+| `.zip`, `.gz`, `.tar` | All books from the archive |
 
-[./books](./books)
+The books that the app offers are also in the folder [books](books). Some of them have unreadable text at the beginning:
+it comes from the original EPUB files.
 
-1. download the json-book
-2. un-zip if it in zip-file
-3. import as json-file
+The menu of a book on the home page has:
 
-Some books may contain unreadable text at the beginning.
-This is a result of import from epub-files.
+- **Edit**: the title, headers, bookmarks and translation.
+- **Export**: saves the book to a `.book.json` file, with its bookmarks and translation.
+- **Delete**: a copy of the book is exported to a file first.
 
-## Functionality
+> **Keep copies of your books.** They exist only in your browser and disappear if you clear the data of the site. Export the books
+> that are important to you, and use the same files to move them to another device.
 
-You can open a plain text file (UTF-8 encoding).
-This text will be converted into inner format
-and stored locally in you web-browser storage (IDB-storage).
+### How to add a translation
 
-You can customize appearance (text size, colors, background and other).
+A book from a `.txt`, `.epub` or `.fb2` file has no translation at first. To add it:
 
-It supports multiple bookmarks and automatically remembers last position.
+1. In the menu of the book choose "Edit", then "Export for translation". You get a Word document.
+2. Translate the document in any service that keeps the format, for example in Google Translate, "Documents". The icon in the header of the
+   editor opens it. You can change this link in Settings, Other.
+3. Choose "Import translation", select the translated document and save the book.
 
-It provides integration with translation.
+## Reading
 
-It has a built-in dictionary viewer, which support json-format dictionaries.
-Some tools and dictionary was created to support json-format dictionaries.
+- **Translation**: click a sentence. The translation button in the header shows or hides the translation of the whole text.
+  A sentence without a translation gets an icon that opens its online translation in a new tab. You can change the service and the languages,
+  or turn the icon off, in Settings, Other.
+- **Dictionary**: click a word. On a narrow screen, double-click it.
+- **Bookmarks**: the star adds or removes a bookmark on the current paragraph, the one in the frame.
+- **Menu**: bookmarks, headers, light or dark theme, and a field to go to a paragraph by its number or to find a text.
+- The app remembers where you stopped in each book.
+- The numbers in the header are the current paragraph, the next header and the last paragraph.
 
-### Dictionary functionality
+| Key | Action |
+| --- | --- |
+| `n` | Next paragraph |
+| `1` | Add or remove a bookmark |
+| `0` or `Esc` | Menu |
+| `Home` | Home page |
+| `5` | Sync the position, if it is turned on |
 
-#### go to Settings
+## Dictionary
 
-- Load morphology.json and morphology-replace-rules.json.
-  See: [dictionary](https://github.com/andrew2020wit/foreign-reader/tree/master/dictionary)
-- Load main-dictionary. See "
-  wordset-with-tr.json": [dictionary](https://github.com/andrew2020wit/foreign-reader/tree/master/dictionary)
-- Turn-on dictionary-functionality.
+The English dictionary has about 57,000 words and phrases with definitions, transcriptions, synonyms and examples. It is made from Open English
+WordNet and Wiktionary: see [its sources and licence](dictionary/english-dictionary-readme.md).
 
-#### There are some tools to convert dsl and mdx dictionaries to json, but they are specific for the certain dictionary.
+The app finds the dictionary form of an English word itself: *went* → *go*, *wolves* → *wolf*.
 
-See also:
+Above the article there are links to the same word in online dictionaries. You can change them in Settings, Dictionary.
 
-Parser for Lingvo en-ru
-dsl-dictionary: [https://github.com/andrew2020wit/dsl-dictionary-parser](https://github.com/andrew2020wit/dsl-dictionary-parser)
+The dictionary also has its own page: the book icon on the home page. There you can search with `*` in place of any letters.
 
-Some utils (uniter and other) are also there.
+### Another dictionary
 
-Parser for Cambridge Advanced Learner's Dictionary 4th, mdx
-format: [https://github.com/andrew2020wit/cald-mdx-to-json](https://github.com/andrew2020wit/cald-mdx-to-json)
+You can import your own dictionary, also for another language, in Settings, Dictionary. It is a JSON file in
+[this format](dictionary/dictionary.interface.ts), or an archive with such files. It replaces the present dictionary.
 
-#### Morphology Replace Rules
+For a language other than English, turn off "Use built-in morphology" there and import your own files with word forms and rules. Examples are in
+[dictionary/morphology](dictionary/morphology).
 
-See about morphology-replace-rules [here](https://github.com/andrew2020wit/foreign-reader/tree/master/dictionary/utils)
+### The dictionary in other programs
 
-You can define you own Morphology Replace Rules.
+You can open a word by a link, for example from a browser extension:
 
-index: index for replacement ( - 1 => from end)
+- `https://andrew2020wit.github.io/foreign-reader/dictionary-viewer?term=framework`
+- `https://andrew2020wit.github.io/foreign-reader/dictionary-viewer?hideInput=true&hideMenu=true&term=framework`, only the article
 
-See example /dictionary/morphology-replace-rules.json
+Extensions for Chrome that can use it:
 
-And see /dictionary/utils/compute-morphology-rule(.spec).ts
+- [One click side panel dictionary](https://chromewebstore.google.com/detail/one-click-side-panel-dict/bihbnoacpbepagocdgpghehbdeacdfjh)
+  ([source](https://github.com/andrew2020wit/dictionary-sidebar-chrome-extension)): shows the word that you click on any page.
+- [Selection Search](https://chromewebstore.google.com/detail/selection-search/gipnlpdeieaidmmeaichnddnmjmcakoe), by another author: write
+  `%s` in place of the word in its settings.
 
-## Urls-tip
+## Settings
 
-You can use web-url to search %s:
-
-https://andrew2020wit.github.io/foreign-reader/dictionary-viewer?term=framework
-https://andrew2020wit.github.io/foreign-reader/dictionary-viewer?hideInput=true&hideMenu=true&term=framework
-
-https://andrew2020wit.github.io/foreign-reader/create-example?add=%s
-
-with (for example) [selection-search chrome-extension](https://chromewebstore.google.com/detail/selection-search/gipnlpdeieaidmmeaichnddnmjmcakoe)
-
-(see its settings)
-
-### Hot-keys
-
-GoHome: 'Home', ShowMenu: '0', 'Escape', GoToNextItem: 'n', MarkIt: '1',
-
-### About some custom styles
-
-Custom styles are applied only to the book-page.
-
-You can use any css-values.
-
-Accent colors are related to headers.
-
-Color primary/accent/warn - for buttons.
-
-#### Background
-
-You can use [these](https://github.com/andrew2020wit/foreign-reader/tree/master/docs/assets/background)
-or other.
-
-Like: "url(https://andrew2020wit.github.io/foreign-reader/assets/background/fancy-deboss.png)" or "none"
+- **Appearance**: light, dark or system mode, and a theme for each of them. There are calm themes for long reading.
+- **Book styles**: text sizes, page width, font, colors and a background image from your file, with a preview. They apply only to the page of
+  a book.
+- **Dictionary**: import of a dictionary, word forms, links to online dictionaries.
+- **Sync**: keeps the reading position the same on several devices. It needs [your own server](sync-service/sp-readme.md) and is off by default.
+- **Other**: the online translation of sentences, links to a translator and a cloud drive in the book editor.
 
 ## Related projects
 
-### Convert epub-files to json files for Foreign Reader with bing-translate (auto translate)
+Books:
 
-[https://github.com/andrew2020wit/epub-to-json-for-fr](https://github.com/andrew2020wit/epub-to-json-for-fr)
+- [AF JSON Book Creator](https://andrew2020wit.github.io/af-json-book-creator/)
+  ([source](https://github.com/andrew2020wit/af-json-book-creator)): makes books from text files, EPUB and subtitles in the browser.
+- [epub-to-json-for-fr](https://github.com/andrew2020wit/epub-to-json-for-fr): converts EPUB files and can translate them automatically.
+- [srt-to-json-book](https://github.com/andrew2020wit/srt-to-json-book): converts `.srt` subtitles.
+- [A prompt](ai-promts/gemini-ai-promt-convert-mp3-to-json-book.txt) for an AI chat that makes a book from an audio file.
 
-### Convert srt-files (subtitles) to json-book (Foreign Reader)
+The format of a book is described in [book-interface](book-interface).
 
-[https://github.com/andrew2020wit/srt-to-json-book](https://github.com/andrew2020wit/srt-to-json-book)
+Dictionaries:
 
-### Parser for Lingvo en-ru (dsl-dictionary) and other scripts
+- [dsl-dictionary-parser](https://github.com/andrew2020wit/dsl-dictionary-parser): converts the Lingvo en-ru dictionary (DSL).
+- [cald-mdx-to-json](https://github.com/andrew2020wit/cald-mdx-to-json): converts Cambridge Advanced Learner's Dictionary, 4th edition (MDX).
+- [json-dictionary-utils](https://github.com/andrew2020wit/json-dictionary-utils): joins several dictionaries and exports them to Anki.
 
-1. Convert a dsl dictionary to json
-2. create morphology.json
-3. create the json wordset dictionary
-4. add transcription to a json-dictionary from other json-dictionary
-
-dsl-dictionary: [https://github.com/andrew2020wit/dsl-dictionary-parser](https://github.com/andrew2020wit/dsl-dictionary-parser)
-
-### Parser for Cambridge Advanced Learner's Dictionary 4th, (mdx format)
-
-Convert mdx dictionary to json format.
-
-additional scripts: 
-
-1. create favorites-examples list for 'Foreign Reader'.
-2. favorite-list-to-csv.js
-
-[https://github.com/andrew2020wit/cald-mdx-to-json](https://github.com/andrew2020wit/cald-mdx-to-json)
-
-### JSON-dictionary utils
-
-1. You can use it to unite several json dictionaries.
-2. You can convert the json-dictionary to an anki text file (to import in Anki).
-   It also creates the copy of the json-dictionary with "externalId",
-   which you can use with Foreign Reader.
-
-[https://github.com/andrew2020wit/json-dictionary-utils](https://github.com/andrew2020wit/json-dictionary-utils)
-
-### One click side panel dictionary (Chrome extension)
-
-It can "use wiktionary.org" or "https://andrew2020wit.github.io/foreign-reader/dictionary-viewer" as a dictionary.
-
-[https://github.com/andrew2020wit/dictionary-sidebar-chrome-extension](https://github.com/andrew2020wit/dictionary-sidebar-chrome-extension)
-
-[https://chromewebstore.google.com/detail/one-click-side-panel-dict/bihbnoacpbepagocdgpghehbdeacdfjh](https://chromewebstore.google.com/detail/one-click-side-panel-dict/bihbnoacpbepagocdgpghehbdeacdfjh)
-
-## Changelog
-
-[Changelog](https://github.com/andrew2020wit/foreign-reader/blob/master/changelog.md)
+The converters are made for these dictionaries and may not work with others.
 
 ## Licence
 

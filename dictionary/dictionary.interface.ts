@@ -1,4 +1,4 @@
-import {IMorphologyReplaceRule} from "./utils/morphology-replace-rule.interface";
+import {IMorphologyReplaceRule} from "./morphology/utils/morphology-replace-rule.interface";
 
 export interface IMorphologyReplaceRulesDictionary {
   morphologyReplaceRules: IMorphologyReplaceRule[];

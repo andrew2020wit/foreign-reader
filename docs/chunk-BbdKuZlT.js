@@ -1,0 +1,1 @@
+function o(n,t){return`${n}-${t}`}export{o as t};

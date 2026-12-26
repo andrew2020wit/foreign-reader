@@ -1,3 +1,15 @@
+- 2026.12.26 7.20.0 a big update: new design, easier import of books, an English dictionary out of the box.
+    - Books: import of EPUB, FB2, text files in any encoding and archives, several files at once.
+    - Books: the app offers several English books with a Russian translation at the first start.
+    - Book editor: change the title, headers and bookmarks of a book, add a translation with the help of a Word document.
+    - Reading: a sentence without a translation has an icon that opens its online translation.
+    - Dictionary: a new English dictionary with about 57,000 words and phrases, the app offers to download it at the first start.
+    - Dictionary: the app finds the dictionary form of English words itself (went - go, wolves - wolf).
+    - Dictionary: a double click on a synonym or an antonym opens it.
+    - Appearance: light and dark themes, calm themes for long reading, a new font for books.
+    - Settings: divided into tabs, book styles have a preview, the background image is chosen from your files.
+    - Safer data: a failed import keeps your old books and dictionary, a book is deleted only after its copy is saved to a file.
+    - Many fixes: the reading position, bookmarks, hotkeys in any keyboard layout, word selection, dictionary search, work without the Internet.
 - 2026.09.04 5.1.2 fix: restoreCurrentPositionAfterWindowResizing
 - 2026.08.31 5.1.0 settings: sync toggler
 - 2026.08.22 v5 technical rework, betta version

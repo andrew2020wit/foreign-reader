@@ -79,8 +79,16 @@ The app can download a ready English dictionary itself, see [english-dictionary-
 
 ### Fields
 
-Top level: `terms` is required and must not be empty. `formatDescriptor`, `dictionaryName`, `dictionaryTermLanguage`, `dictionaryLicense` and
-`updateDate` are recommended, but the app does not show them.
+Top level: `terms` is required and must not be empty. The other fields are recommended:
+
+| Field | Description |
+| --- | --- |
+| `dictionaryName` | Shown in Settings, Dictionary |
+| `dictionaryLicense` | Shown there too, as plain text. Links that start with `http://` or `https://` can be clicked, so give the address of the sources here |
+| `updateDate` | Shown there too. Write it as `2026-12-26` or `2026-12-26T10:00:00Z`: then it is shown in the language of the interface, any other text is shown as it is |
+| `formatDescriptor`, `dictionaryTermLanguage` | The app does not use them |
+
+When several dictionaries are imported from one archive, the settings show the fields of each of them.
 
 Term:
 

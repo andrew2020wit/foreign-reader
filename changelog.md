@@ -1,3 +1,5 @@
+- 2026.12.26 7.21.0 the interface in six languages: English, Russian, Ukrainian, German, French and Spanish.
+    - The app takes the language of the browser at first, you can choose another one in Settings, Appearance.
 - 2026.12.26 7.20.0 a big update: new design, easier import of books, an English dictionary out of the box.
     - Books: import of EPUB, FB2, text files in any encoding and archives, several files at once.
     - Books: the app offers several English books with a Russian translation at the first start.

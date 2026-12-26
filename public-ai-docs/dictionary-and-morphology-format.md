@@ -97,6 +97,7 @@ Article:
 | `definitions` | Yes | Array of definitions, the most common first |
 | `transcription` | No | Shown as it is, so include the slashes or brackets: `/aˈblaɾ/` |
 | `etymology` | No | |
+| `audioUrls` | No | Array of links to the pronunciation. The app does not use it now |
 | `dictionaryName` | No | Shown next to the article. Useful when several dictionaries are joined |
 
 Definition:
@@ -106,7 +107,7 @@ Definition:
 | `definition` | Yes | An explanation or a translation |
 | `lexicalUnit` | No | A phrase or idiom that this definition is about. Shown as a title above it |
 | `synonym`, `antonym` | No | One string. Separate several words with <code>&nbsp;&#124;&nbsp;</code>, as in the example |
-| `examples` | No | Array of `{ "original": string, "translation"?: string }`. They are hidden until a click on the definition |
+| `examples` | No | Array of `{ "original": string, "translation"?: string }`. They are hidden until a click on the definition. The type also has `audioUrl` and `externalId`: the app does not use them now |
 | `showDetails` | No | `true` shows the examples at once |
 | `level` | No | Level of the word, for example `B1`. The app does not show it now |
 

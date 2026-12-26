@@ -68,6 +68,6 @@ export interface IDBBookImages {
 }
 
 export interface IDBTermsList {
-  id: 1,
+  id: 1;
   terms: string[];
 }

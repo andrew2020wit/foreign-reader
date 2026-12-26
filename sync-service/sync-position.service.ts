@@ -6,7 +6,9 @@ import { HttpClient } from '@angular/common/http';
   providedIn: 'root',
 })
 export class SyncPositionService {
-  public readonly localStorageKey = 'syncPositionServiceUrl-foreign-reader';
+  public readonly syncUrlLocalStorageKey = 'syncPositionServiceUrl-foreign-reader';
+  public readonly syncIsOnStorageKey = 'sync-is-on-foreign-reader';
+
   public isOn = signal(false);
 
   private syncPositionServiceUrl = '';
@@ -17,8 +19,8 @@ export class SyncPositionService {
     this.loadFromLocalStorage();
   }
 
-  public getBookPosition(bookId: string, position: number): Observable<{blockId: number}> {
-    return this.httpClient.get<{blockId: number}>(this.syncPositionServiceUrl + '/api/book/position', {
+  public getBookPosition(bookId: string, position: number): Observable<{ blockId: number }> {
+    return this.httpClient.get<{ blockId: number }>(this.syncPositionServiceUrl + '/api/book/position', {
       params: {
         bookId,
         position,
@@ -27,10 +29,12 @@ export class SyncPositionService {
   }
 
   private loadFromLocalStorage(): void {
-    const storedValue = (localStorage.getItem(this.localStorageKey) || '')?.trim() || '';
+    const url = (localStorage.getItem(this.syncUrlLocalStorageKey) || '')?.trim() || '';
 
-    this.syncPositionServiceUrl = storedValue;
+    this.syncPositionServiceUrl = url;
 
-    this.isOn.set(!!storedValue);
+    const isOn = !!(localStorage.getItem(this.syncIsOnStorageKey) || '')?.trim();
+
+    this.isOn.set(!!url && isOn);
   }
 }

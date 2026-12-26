@@ -6,8 +6,8 @@ application for reading books in a foreign language.
 The app has no server of its own: everything is kept in the browser. Position sync is optional and off by default. With it, a user who reads the same book on
 several devices continues from the furthest place. The user needs their own server, and it has **only one endpoint**.
 
-The client in the app: [sync-position.service.ts](../sync-service/sync-position.service.ts), the class `SyncPositionService`. The app now also has a
-switch that turns the sync on and off, the request is the same.
+The client in the app: [sync-position.service.ts](../sync-service/sync-position.service.ts), the class `SyncPositionService`. The sync works only
+when it is turned on in the settings and the server URL is not empty.
 
 ## Request
 

@@ -1,4 +1,4 @@
-import {IMorphologyReplaceRule} from "./morphology/utils/morphology-replace-rule.interface";
+import { IMorphologyReplaceRule } from './morphology/utils/morphology-replace-rule.interface';
 
 export interface IMorphologyReplaceRulesDictionary {
   morphologyReplaceRules: IMorphologyReplaceRule[];
@@ -40,6 +40,7 @@ export interface IArticle {
   partOfSpeech: string;
   etymology?: string;
   transcription?: string;
+  audioUrls?: string[];
   definitions: IDefinition[];
 }
 
@@ -55,6 +56,7 @@ export interface IDefinition {
 
 export interface IExample {
   original: string;
+  audioUrl?: string;
   translation?: string;
   externalId?: string;
 }

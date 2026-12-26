@@ -1,15 +1,14 @@
 import { computeMorphologyRule } from './compute-morphology-rule';
-import {TMorphologyReplaceRulesIds} from "./compute-morphology-rule-ids.type";
-import {morphologyReplaceRules} from "./morphology-replace-rules";
+import { TMorphologyReplaceRulesIds } from './compute-morphology-rule-ids.type';
+import { morphologyReplaceRules } from './morphology-replace-rules';
 
 function computedNewTerm(ruleId: TMorphologyReplaceRulesIds, term: string): string {
-  const rule = morphologyReplaceRules.find(item => item.ruleId === ruleId)!;
+  const rule = morphologyReplaceRules.find((item) => item.ruleId === ruleId)!;
 
   return computeMorphologyRule(term, rule)!;
 }
 
 describe('computeMorphologyRule', () => {
-
   it('PluralNounS: books => book', () => {
     const ruleId: TMorphologyReplaceRulesIds = 'PluralNounS';
     const term = 'books';
@@ -82,7 +81,6 @@ describe('computeMorphologyRule', () => {
     expect(computedNewTerm(ruleId, term)).toBe(newTerm);
   });
 
-
   it('Comparative: richer => rich', () => {
     const ruleId: TMorphologyReplaceRulesIds = 'Comparative';
     const term = 'richer';
@@ -138,5 +136,4 @@ describe('computeMorphologyRule', () => {
 
     expect(computedNewTerm(ruleId, term)).toBe(newTerm);
   });
-
 });

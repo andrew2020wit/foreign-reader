@@ -36,7 +36,7 @@ To have it as a separate application, use "Install" or "Add to Home screen" in t
 | `.txt` | The text. The encoding is detected automatically |
 | `.epub` | The text with images and the table of contents |
 | `.fb2` | The text with notes and images, and the titles of chapters |
-| `.book.json` | A book of Foreign Reader: the text, images, headers, bookmarks and translation |
+| `.book.json` | A book of Foreign Reader: the text, images, headers, bookmarks, translation and reading position |
 | `.zip`, `.gz`, `.tar` | All books from the archive |
 
 The books that the app offers are also in the folder [books](books). Some of them have unreadable text at the beginning:
@@ -45,7 +45,7 @@ it comes from the original EPUB files.
 The menu of a book on the home page has:
 
 - **Edit**: the title, headers, bookmarks and translation.
-- **Export**: saves the book to a `.book.json` file, with its bookmarks and translation.
+- **Export**: saves the book to a `.book.json` file, with its bookmarks, translation and reading position.
 - **Delete**: a copy of the book is exported to a file first.
 
 > **Keep copies of your books.** They exist only in your browser and disappear if you clear the data of the site. Export the books

@@ -38,7 +38,7 @@ Um sie als eigenständige App zu nutzen, wählen Sie im Menü Ihres Browsers „
 | `.txt` | Den Text. Die Zeichenkodierung wird automatisch erkannt |
 | `.epub` | Den Text mit Bildern und das Inhaltsverzeichnis |
 | `.fb2` | Den Text mit Anmerkungen und Bildern und die Kapitelüberschriften |
-| `.book.json` | Ein Buch von Foreign Reader: Text, Bilder, Überschriften, Lesezeichen und Übersetzung |
+| `.book.json` | Ein Buch von Foreign Reader: Text, Bilder, Überschriften, Lesezeichen, Übersetzung und Leseposition |
 | `.zip`, `.gz`, `.tar` | Alle Bücher aus dem Archiv |
 
 Die Bücher, die die App anbietet, liegen auch im Ordner [books](../books). Einige davon enthalten am Anfang unlesbaren Text:
@@ -47,7 +47,7 @@ Er stammt aus den ursprünglichen EPUB-Dateien.
 Das Menü eines Buches auf der Startseite enthält:
 
 - **Bearbeiten**: Titel, Überschriften, Lesezeichen und Übersetzung.
-- **Exportieren**: speichert das Buch mit seinen Lesezeichen und seiner Übersetzung in einer `.book.json`-Datei.
+- **Exportieren**: speichert das Buch mit seinen Lesezeichen, seiner Übersetzung und der Leseposition in einer `.book.json`-Datei.
 - **Löschen**: Vorher wird eine Kopie des Buches in eine Datei exportiert.
 
 > **Bewahren Sie Kopien Ihrer Bücher auf.** Sie existieren nur in Ihrem Browser und verschwinden, wenn Sie die Daten der Website löschen.

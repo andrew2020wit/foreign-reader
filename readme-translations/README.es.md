@@ -38,7 +38,7 @@ Para tenerla como una aplicación independiente, use «Instalar» o «Añadir a 
 | `.txt` | El texto. La codificación se detecta automáticamente |
 | `.epub` | El texto con las imágenes y el índice |
 | `.fb2` | El texto con las notas y las imágenes, y los títulos de los capítulos |
-| `.book.json` | Un libro de Foreign Reader: el texto, las imágenes, los encabezados, los marcadores y la traducción |
+| `.book.json` | Un libro de Foreign Reader: el texto, las imágenes, los encabezados, los marcadores, la traducción y la posición de lectura |
 | `.zip`, `.gz`, `.tar` | Todos los libros del archivo comprimido |
 
 Los libros que ofrece la aplicación también están en la carpeta [books](../books). Algunos tienen texto ilegible al principio:
@@ -47,7 +47,7 @@ procede de los archivos EPUB originales.
 El menú de un libro en la página de inicio contiene:
 
 - **Editar**: el título, los encabezados, los marcadores y la traducción.
-- **Exportar**: guarda el libro en un archivo `.book.json`, con sus marcadores y su traducción.
+- **Exportar**: guarda el libro en un archivo `.book.json`, con sus marcadores, su traducción y la posición de lectura.
 - **Eliminar**: antes se exporta una copia del libro a un archivo.
 
 > **Guarde copias de sus libros.** Solo existen en su navegador y desaparecen si borra los datos del sitio. Exporte los libros

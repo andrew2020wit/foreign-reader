@@ -38,7 +38,7 @@ Pour l'utiliser comme une application à part, choisissez « Installer » ou « 
 | `.txt` | Le texte. L'encodage est détecté automatiquement |
 | `.epub` | Le texte avec les images et la table des matières |
 | `.fb2` | Le texte avec les notes et les images, et les titres des chapitres |
-| `.book.json` | Un livre de Foreign Reader : le texte, les images, les titres, les signets et la traduction |
+| `.book.json` | Un livre de Foreign Reader : le texte, les images, les titres, les signets, la traduction et la position de lecture |
 | `.zip`, `.gz`, `.tar` | Tous les livres de l'archive |
 
 Les livres proposés par l'application se trouvent aussi dans le dossier [books](../books). Certains contiennent au début du texte illisible :
@@ -47,7 +47,7 @@ il provient des fichiers EPUB d'origine.
 Le menu d'un livre sur la page d'accueil contient :
 
 - **Modifier** : le titre du livre, les titres des chapitres, les signets et la traduction.
-- **Exporter** : enregistre le livre dans un fichier `.book.json`, avec ses signets et sa traduction.
+- **Exporter** : enregistre le livre dans un fichier `.book.json`, avec ses signets, sa traduction et la position de lecture.
 - **Supprimer** : une copie du livre est d'abord exportée dans un fichier.
 
 > **Gardez des copies de vos livres.** Ils n'existent que dans votre navigateur et disparaissent si vous effacez les données du site. Exportez

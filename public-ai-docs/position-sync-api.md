@@ -63,7 +63,8 @@ RETURNING position;
 
 - It sends the request only when the user presses the sync button or the key `5` on the page of a book, and when they add or remove a bookmark. There are no requests
   while scrolling or when a book is opened.
-- It shows the received position in a message.
+- It shows the received position in a message. If `blockId` is missing, is not a whole number or is not a paragraph of the book, the app shows an error
+  and stays at the same paragraph.
 - If `blockId` is bigger than the sent position and than the current one, the book goes to this paragraph. Otherwise it stays: the app never moves back.
 
 ## Requirements for the server

@@ -121,13 +121,13 @@ The key is `"<paragraph id>-<index of the sentence in text>"`, both from zero: `
 Array of `{ "id": number, "text": string }`, where `id` is the paragraph where the chapter starts.
 
 - Both fields are required in every header. A file with a header without one of them or with an `id` like `"0"` is refused.
-- Sort them by `id`. One paragraph can have only one header.
+- Sort them by `id`: the app sorts them itself when it opens a book, but other programs may not. One paragraph can have only one header.
 - The text of the header is shown above its paragraph and in the menu. It is not a part of `content`: it cannot be clicked and has no
   translation. So keep the title of the chapter as a usual paragraph too, and point the header to it, as in the example.
 
 ### `markedItems`
 
-Paragraph ids as numbers (a file with other values is refused), sorted, without repetitions. These are bookmarks that the user makes while
+Paragraph ids as numbers (a file with other values is refused), sorted, without repetitions: the app corrects this itself when it opens a book. These are bookmarks that the user makes while
 reading. Write `[]` in a new book and keep them when you edit an existing one.
 
 ### `images`

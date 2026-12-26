@@ -22,7 +22,7 @@ TypeScript types: [dictionary.interface.ts](../dictionary/dictionary.interface.t
 
 ## How the app finds a word
 
-1. The word is trimmed and changed to lower case.
+1. The word is trimmed and changed to lower case. Letters with accents are written as one character (Unicode NFC), so `é` from any book is the same.
 2. If the dictionary has exactly this term, its article is shown.
 3. The app also looks for base forms: first in the irregular forms, then by the rules, in their order. Only the forms that the dictionary has as terms
    count.
@@ -126,7 +126,7 @@ not imported, and a message names the term. A missing field or `null` does not s
 ### Rules
 
 - All texts are plain: HTML and Markdown are not interpreted.
-- Write each term as it is spelled: `Haus`, `Polish`. The search ignores the case, and the article shows the spelling from the file. The search
+- Write each term as it is spelled: `Haus`, `Polish`. The app saves it in Unicode NFC. The search ignores the case, and the article shows the spelling from the file. The search
   suggestions and "See also" are in lower case.
 - Terms that differ only in case or in spaces at the ends (`Polish` and `polish`) are joined into one with the articles
   of both, in the order of the file.
@@ -157,7 +157,7 @@ not imported, and a message names the term. A missing field or `null` does not s
 | `i` | Yes | Input: the form in a text |
 | `o` | Yes | Output: the base form, a term of the dictionary |
 
-- Both are not empty strings. They are saved in lower case.
+- Both are not empty strings. They are saved in lower case and in Unicode NFC.
 - One form has one base form. If `i` is repeated, only the last item works.
 - A list of all forms of all words works too. This is the way for a language where rules are not enough, but the file is read into memory as a whole, so
   leave out the forms that the rules find.
@@ -196,7 +196,7 @@ A rule works if the word has exactly `pattern` at the place `index`. Then `patte
 
 - For an ending, `index` is minus the length of `pattern`: `"ces"` → `-3`. *lápices* → *lápiz*.
 - For a beginning, `index` is `0`: `{ "index": 0, "pattern": "un", "replace": "" }` gives *happy* from *unhappy*.
-- Write `pattern` and `replace` in lower case: the word is already in lower case, and the rules are not changed at the import.
+- Write `pattern` and `replace` in lower case: the word is already in lower case and in Unicode NFC, and the rules are not changed at the import.
 - Nothing can be added after the last letter with an empty `pattern`. Replace the ending instead: `"o"` → `"or"`.
 - A rule can be wide: a result that is not in the dictionary is dropped. But a result that is there by chance is shown.
 - **The order matters**: the first result that the dictionary has is shown, the others go to "See also". Put special and long endings before the short ones.
@@ -232,7 +232,7 @@ const [dictionary, ...morphologyFiles] = process.argv.slice(2).map((path) => JSO
 const problems = [];
 const check = (isCorrect, message) => isCorrect || problems.push(message);
 const isText = (value) => typeof value === 'string' && value.trim() !== '';
-const normalize = (text) => String(text).trim().toLowerCase();
+const normalize = (text) => String(text).normalize('NFC').trim().toLowerCase();
 
 const terms = new Set(dictionary.terms.map(({ term }) => normalize(term)));
 

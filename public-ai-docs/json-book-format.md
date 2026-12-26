@@ -17,6 +17,8 @@ A complete book that can be imported:
   "book": {
     "id": "the-fox-en-uk",
     "title": "The Fox",
+    "language": "en",
+    "translationLanguage": "uk",
     "content": [
       { "id": 0, "text": ["Chapter 1"] },
       { "id": 1, "text": ["The fox was hungry.", "It went to the river."] },
@@ -70,6 +72,8 @@ Top level:
 | --- | --- | --- |
 | `id` | Recommended | String, unique for each book. See [Book id](#book-id) |
 | `title` | Yes | Not empty string |
+| `language` | Recommended | Language of the text. See [Languages](#languages) |
+| `translationLanguage` | Recommended if there is a translation | Language of the translation |
 | `content` | Yes | Array of paragraphs, at least one |
 | `translation` | No | Object: sentence key → translated sentence |
 | `headers` | Write `[]` if none | Table of contents |
@@ -77,6 +81,14 @@ Top level:
 | `images` | No | Images between paragraphs |
 
 Other fields, for example `description` in older files, are ignored and are lost when the app exports the book.
+
+### Languages
+
+`language` and `translationLanguage` are BCP 47 codes: `"en"`, `"uk"`, `"pt-BR"`. Not names: `"English"` is wrong.
+
+- The app marks the text and the translation with them, so that browsers and screen readers know the language. Nothing else depends on them now.
+- Leave a field out if you do not know the language. A wrong code is dropped without a message, the book is imported.
+- The user can change both in "Edit" in the menu of the book.
 
 ### `content`
 
@@ -189,6 +201,12 @@ const check = (isCorrect, message) => isCorrect || problems.push(message);
 check(jsonContentDescription === 'ForeignReaderBook', 'jsonContentDescription is not "ForeignReaderBook"');
 check(typeof book.id === 'string' && book.id.trim(), 'id must be a not empty string');
 check(typeof book.title === 'string' && book.title.trim(), 'title must be a not empty string');
+for (const name of ['language', 'translationLanguage']) {
+  const isCode = /^[a-z]{2,3}(-[a-z\d]{2,8})*$/i.test(book[name] ?? 'en');
+
+  check(isCode, `${name} must be a code like "en" or "pt-BR"`);
+}
+
 check(book.content.length > 0, 'content is empty');
 
 const sentenceKeys = new Set();

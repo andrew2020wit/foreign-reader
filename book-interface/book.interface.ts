@@ -1,6 +1,10 @@
 export interface IBook {
   id: string;
   title: string;
+  /** BCP 47 code of the language of the text, for example `en`. */
+  language?: string;
+  /** BCP 47 code of the language of the translation. */
+  translationLanguage?: string;
   content: IBookParagraph[];
   translation?: Record<string, string>;
   markedItems: IBookParagraph['id'][];
@@ -48,6 +52,8 @@ export interface IDBBookTranslation {
 export interface IDBBookTitle {
   id: IBook['id'];
   title: IBook['title'];
+  language?: IBook['language'];
+  translationLanguage?: IBook['translationLanguage'];
   lastOpenedTime: number;
   currentContentItemId: number;
 }

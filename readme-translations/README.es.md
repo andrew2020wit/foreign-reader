@@ -32,9 +32,9 @@ Para tenerla como una aplicación independiente, use «Instalar» o «Añadir a 
 | Formato | Qué obtiene |
 | --- | --- |
 | `.txt` | El texto. La codificación se detecta automáticamente |
-| `.epub` | El texto y el índice, sin imágenes |
-| `.fb2` | El texto con las notas y los títulos de los capítulos, sin imágenes |
-| `.book.json` | Un libro de Foreign Reader: el texto, los encabezados, los marcadores y la traducción |
+| `.epub` | El texto con las imágenes y el índice |
+| `.fb2` | El texto con las notas y las imágenes, y los títulos de los capítulos |
+| `.book.json` | Un libro de Foreign Reader: el texto, las imágenes, los encabezados, los marcadores y la traducción |
 | `.zip`, `.gz`, `.tar` | Todos los libros del archivo comprimido |
 
 Los libros que ofrece la aplicación también están en la carpeta [books](../books). Algunos tienen texto ilegible al principio:

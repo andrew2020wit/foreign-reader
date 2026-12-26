@@ -1,11 +1,11 @@
 export interface IBook {
   id: string;
   title: string;
-  description: string;
   content: IBookParagraph[];
   translation?: Record<string, string>;
   markedItems: IBookParagraph['id'][];
   headers: IBookHeader[];
+  images?: IBookImages[];
 }
 
 export interface IBookParagraph {
@@ -15,9 +15,25 @@ export interface IBookParagraph {
 
 export type IBookHeader = {
   id: IBookParagraph['id'];
-  isMarked: boolean;
   text: string;
 };
+
+/** Images that stand together between two paragraphs. They are not a part of the text and have no paragraph id of their own. */
+export interface IBookImages {
+  /** The images are before this paragraph. `content.length` is the place after the last one. */
+  id: IBookParagraph['id'];
+  images: IBookImage[];
+}
+
+export interface IBookImage {
+  /** Data URL: `data:image/png;base64,…` */
+  content: string;
+  /** For screen readers and the tooltip. It is empty when the image has no description. */
+  name: string;
+  /** Own size of the image in pixels. An import measures the images without it. */
+  width?: number;
+  height?: number;
+}
 
 export interface IDBBookContent {
   id: IBook['id'];
@@ -32,7 +48,6 @@ export interface IDBBookTranslation {
 export interface IDBBookTitle {
   id: IBook['id'];
   title: IBook['title'];
-  description: IBook['description'];
   lastOpenedTime: number;
   currentContentItemId: number;
 }
@@ -45,6 +60,11 @@ export interface IDBBookMarks {
 export interface IDBBookHeaders {
   id: IBook['id'];
   headers: IBook['headers'];
+}
+
+export interface IDBBookImages {
+  id: IBook['id'];
+  images: IBookImages[];
 }
 
 export interface IDBTermsList {

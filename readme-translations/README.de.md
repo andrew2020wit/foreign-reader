@@ -32,9 +32,9 @@ Um sie als eigenständige App zu nutzen, wählen Sie im Menü Ihres Browsers „
 | Format | Was Sie erhalten |
 | --- | --- |
 | `.txt` | Den Text. Die Zeichenkodierung wird automatisch erkannt |
-| `.epub` | Den Text und das Inhaltsverzeichnis, ohne Bilder |
-| `.fb2` | Den Text mit Anmerkungen und die Kapitelüberschriften, ohne Bilder |
-| `.book.json` | Ein Buch von Foreign Reader: Text, Überschriften, Lesezeichen und Übersetzung |
+| `.epub` | Den Text mit Bildern und das Inhaltsverzeichnis |
+| `.fb2` | Den Text mit Anmerkungen und Bildern und die Kapitelüberschriften |
+| `.book.json` | Ein Buch von Foreign Reader: Text, Bilder, Überschriften, Lesezeichen und Übersetzung |
 | `.zip`, `.gz`, `.tar` | Alle Bücher aus dem Archiv |
 
 Die Bücher, die die App anbietet, liegen auch im Ordner [books](../books). Einige davon enthalten am Anfang unlesbaren Text:

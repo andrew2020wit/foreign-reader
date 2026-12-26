@@ -30,9 +30,9 @@ To have it as a separate application, use "Install" or "Add to Home screen" in t
 | Format | What you get |
 | --- | --- |
 | `.txt` | The text. The encoding is detected automatically |
-| `.epub` | The text and the table of contents, without images |
-| `.fb2` | The text with notes and the titles of chapters, without images |
-| `.book.json` | A book of Foreign Reader: the text, headers, bookmarks and translation |
+| `.epub` | The text with images and the table of contents |
+| `.fb2` | The text with notes and images, and the titles of chapters |
+| `.book.json` | A book of Foreign Reader: the text, images, headers, bookmarks and translation |
 | `.zip`, `.gz`, `.tar` | All books from the archive |
 
 The books that the app offers are also in the folder [books](books). Some of them have unreadable text at the beginning:

@@ -32,9 +32,9 @@ Pour l'utiliser comme une application à part, choisissez « Installer » ou « 
 | Format | Ce que vous obtenez |
 | --- | --- |
 | `.txt` | Le texte. L'encodage est détecté automatiquement |
-| `.epub` | Le texte et la table des matières, sans les images |
-| `.fb2` | Le texte avec les notes et les titres des chapitres, sans les images |
-| `.book.json` | Un livre de Foreign Reader : le texte, les titres, les signets et la traduction |
+| `.epub` | Le texte avec les images et la table des matières |
+| `.fb2` | Le texte avec les notes et les images, et les titres des chapitres |
+| `.book.json` | Un livre de Foreign Reader : le texte, les images, les titres, les signets et la traduction |
 | `.zip`, `.gz`, `.tar` | Tous les livres de l'archive |
 
 Les livres proposés par l'application se trouvent aussi dans le dossier [books](../books). Certains contiennent au début du texte illisible :

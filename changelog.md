@@ -1,3 +1,15 @@
+- 2026.12.26 7.27.0 more information in books and dictionaries, safer import and export.
+    - Books: the export keeps the reading position, and the import opens the book there.
+    - Books: a book has the languages of its text and translation, for example for screen readers. They come from EPUB and FB2, and you can
+      choose them in the book editor.
+    - Books: a JSON book with wrong numbers of paragraphs is not imported, a message names the first wrong one.
+    - The format of a book has new optional fields `language`, `translationLanguage` and `position`, see `book-interface`.
+    - Dictionary: a click on a synonym or an antonym opens it, phrases too (run away).
+    - Dictionary: the name, license, date and number of words of the installed dictionary are in Settings, Dictionary.
+    - Dictionary: an article shows the original spelling of the word (Polish - polish). To get the spelling, the name and the license for a
+      dictionary that you already have, import it again.
+    - Fixes: the text does not move while you scroll in some browsers, words with underscores around them, the hotkey `n` with Caps Lock,
+      links to online dictionaries with several places for the word, the icon of the installed app on Android.
 - 2026.12.26 7.22.1 a new video guide, see the README.
 - 2026.12.26 guides for AI agents, see `public-ai-docs`: your agent can create and translate books, make dictionaries and files with word forms,
   or write your own position sync server.

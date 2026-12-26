@@ -7,7 +7,7 @@
 La mejor aplicación web para leer libros en un idioma extranjero. Con traducción opcional de cada frase y un diccionario integrado.
 Es gratuita para uso personal.
 
-**[Abrir Foreign Reader](https://andrew2020wit.github.io/foreign-reader/)** | [Vídeo](https://youtu.be/A9d6I1Und40) (una versión anterior) | [Historial de cambios](../changelog.md)
+**[Abrir Foreign Reader](https://andrew2020wit.github.io/foreign-reader/)** | [Videoguía](https://andrew2020wit.github.io/foreign-reader/assets/guide/foreign-reader-guide.mp4) | [Historial de cambios](../changelog.md)
 
 ![Un libro con la traducción de una frase y el diccionario](../imgs/book.jpg)
 
@@ -22,6 +22,10 @@ Es gratuita para uso personal.
 2. En el primer inicio, la aplicación descarga un diccionario de inglés (unos 4 MB) y ofrece varios libros en inglés con traducción al ruso.
    Puede cancelar ambas cosas; en ese caso, la aplicación volverá a ofrecerlas en el próximo inicio.
 3. Abra un libro y haga clic en cualquier frase.
+
+La videoguía (3 minutos, sin sonido, subtítulos en inglés) muestra todo esto y más:
+
+<a href="https://andrew2020wit.github.io/foreign-reader/assets/guide/foreign-reader-guide.mp4"><img src="../imgs/video-guide.jpg" width="480" alt="Videoguía"></a>
 
 Para tenerla como una aplicación independiente, use «Instalar» o «Añadir a pantalla de inicio» en el menú de su navegador.
 

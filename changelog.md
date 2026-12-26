@@ -1,3 +1,4 @@
+- 2026.12.26 7.22.1 a new video guide, see the README.
 - 2026.12.26 guides for AI agents, see `public-ai-docs`: your agent can create and translate books, make dictionaries and files with word forms,
   or write your own position sync server.
 - 2026.12.26 7.22.0 images in books.

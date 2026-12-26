@@ -5,7 +5,7 @@
 The best web application for reading books in a foreign language. With an optional translation of every sentence and a built-in dictionary.
 It is free for personal use.
 
-**[Open Foreign Reader](https://andrew2020wit.github.io/foreign-reader/)** | [Video](https://youtu.be/A9d6I1Und40) (an older version) | [Changelog](changelog.md)
+**[Open Foreign Reader](https://andrew2020wit.github.io/foreign-reader/)** | [Video guide](https://andrew2020wit.github.io/foreign-reader/assets/guide/foreign-reader-guide.mp4) | [Changelog](changelog.md)
 
 ![A book with the translation of a sentence and the dictionary](imgs/book.jpg)
 
@@ -20,6 +20,10 @@ It is free for personal use.
 2. At the first start the app downloads an English dictionary (about 4 MB) and offers several English books with a Russian translation.
    You can cancel both, then the app offers them again at the next start.
 3. Open a book and click any sentence.
+
+The video guide (3 minutes, no sound) shows all of this and more:
+
+<a href="https://andrew2020wit.github.io/foreign-reader/assets/guide/foreign-reader-guide.mp4"><img src="imgs/video-guide.jpg" width="480" alt="Video guide"></a>
 
 To have it as a separate application, use "Install" or "Add to Home screen" in the menu of your browser.
 

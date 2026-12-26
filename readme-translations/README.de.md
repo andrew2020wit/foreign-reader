@@ -7,7 +7,7 @@
 Die beste Web-App zum Lesen von Büchern in einer Fremdsprache. Mit optionaler Übersetzung jedes Satzes und integriertem Wörterbuch.
 Für den persönlichen Gebrauch ist sie kostenlos.
 
-**[Foreign Reader öffnen](https://andrew2020wit.github.io/foreign-reader/)** | [Video](https://youtu.be/A9d6I1Und40) (eine ältere Version) | [Änderungsverlauf](../changelog.md)
+**[Foreign Reader öffnen](https://andrew2020wit.github.io/foreign-reader/)** | [Videoanleitung](https://andrew2020wit.github.io/foreign-reader/assets/guide/foreign-reader-guide.mp4) | [Änderungsverlauf](../changelog.md)
 
 ![Ein Buch mit der Übersetzung eines Satzes und dem Wörterbuch](../imgs/book.jpg)
 
@@ -22,6 +22,10 @@ Für den persönlichen Gebrauch ist sie kostenlos.
 2. Beim ersten Start lädt die App ein englisches Wörterbuch herunter (etwa 4 MB) und bietet mehrere englische Bücher mit russischer
    Übersetzung an. Sie können beides abbrechen, dann bietet die App es beim nächsten Start erneut an.
 3. Öffnen Sie ein Buch und klicken Sie auf einen beliebigen Satz.
+
+All das und mehr zeigt die Videoanleitung (3 Minuten, ohne Ton, Untertitel auf Englisch):
+
+<a href="https://andrew2020wit.github.io/foreign-reader/assets/guide/foreign-reader-guide.mp4"><img src="../imgs/video-guide.jpg" width="480" alt="Videoanleitung"></a>
 
 Um sie als eigenständige App zu nutzen, wählen Sie im Menü Ihres Browsers „Installieren“ oder „Zum Startbildschirm hinzufügen“.
 

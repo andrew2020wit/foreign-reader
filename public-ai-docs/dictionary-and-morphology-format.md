@@ -119,6 +119,10 @@ Definition:
 | `showDetails` | No | `true` shows the examples at once |
 | `level` | No | Level of the word, for example `B1`. The app does not show it now |
 
+The import checks the types of the fields that it cannot show otherwise: `term`, `partOfSpeech`, `synonym` and `antonym` are strings,
+`articles`, `definitions` and `examples` are arrays of objects. When one of them has another type, for example `"synonym": ["walk"]`, the file is
+not imported, and a message names the term. A missing field or `null` does not stop the import.
+
 ### Rules
 
 - All texts are plain: HTML and Markdown are not interpreted.

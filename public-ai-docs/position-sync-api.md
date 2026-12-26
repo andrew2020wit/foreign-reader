@@ -195,7 +195,8 @@ The responses must have the header `Access-Control-Allow-Origin`. Delete the rec
 
 1. Open Settings, Sync.
 2. Turn on "Sync the reading position".
-3. Enter "Server URL": **without a slash at the end and without `/api/book/position`**, for example `http://localhost:3003`.
+3. Enter "Server URL": **with `http://` or `https://` and without `/api/book/position`**, for example `http://localhost:3003`. An address without the
+   protocol is not saved. A slash at the end does not matter.
 4. Press "Apply". The page is reloaded.
 5. Open a book and press the sync button or `5`. The message "Position: …" means that it works.
 

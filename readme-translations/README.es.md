@@ -27,9 +27,7 @@ Para tenerla como una aplicación independiente, use «Instalar» o «Añadir a 
 
 ## Libros
 
-La interfaz de la aplicación está en inglés, por eso los nombres de los botones y las secciones se dan aquí tal como aparecen en ella.
-
-"Import book" (importar libro), en la página de inicio, abre uno o varios archivos a la vez:
+«Importar libro», en la página de inicio, abre uno o varios archivos a la vez:
 
 | Formato | Qué obtiene |
 | --- | --- |
@@ -44,9 +42,9 @@ procede de los archivos EPUB originales.
 
 El menú de un libro en la página de inicio contiene:
 
-- **Edit** (editar): el título, los encabezados, los marcadores y la traducción.
-- **Export** (exportar): guarda el libro en un archivo `.book.json`, con sus marcadores y su traducción.
-- **Delete** (eliminar): antes se exporta una copia del libro a un archivo.
+- **Editar**: el título, los encabezados, los marcadores y la traducción.
+- **Exportar**: guarda el libro en un archivo `.book.json`, con sus marcadores y su traducción.
+- **Eliminar**: antes se exporta una copia del libro a un archivo.
 
 > **Guarde copias de sus libros.** Solo existen en su navegador y desaparecen si borra los datos del sitio. Exporte los libros
 > que sean importantes para usted y use esos mismos archivos para pasarlos a otro dispositivo.
@@ -55,16 +53,16 @@ El menú de un libro en la página de inicio contiene:
 
 Un libro de un archivo `.txt`, `.epub` o `.fb2` no tiene traducción al principio. Para añadirla:
 
-1. En el menú del libro elija "Edit" y luego "Export for translation" (exportar para traducir). Obtendrá un documento de Word.
+1. En el menú del libro elija «Editar» y luego «Exportar para traducir». Obtendrá un documento de Word.
 2. Traduzca el documento en cualquier servicio que conserve el formato, por ejemplo en el Traductor de Google, «Documentos». Lo abre el icono
-   de la cabecera del editor. Puede cambiar este enlace en Settings, Other.
-3. Elija "Import translation" (importar traducción), seleccione el documento traducido y guarde el libro.
+   de la cabecera del editor. Puede cambiar este enlace en «Ajustes», «Otros».
+3. Elija «Importar traducción», seleccione el documento traducido y guarde el libro.
 
 ## Lectura
 
 - **Traducción**: haga clic en una frase. El botón de traducción de la cabecera muestra u oculta la traducción de todo el texto.
   Una frase sin traducción recibe un icono que abre su traducción en línea en una pestaña nueva. Puede cambiar el servicio y los idiomas,
-  o desactivar el icono, en Settings, Other.
+  o desactivar el icono, en «Ajustes», «Otros».
 - **Diccionario**: haga clic en una palabra. En una pantalla estrecha, haga doble clic.
 - **Marcadores**: la estrella añade o quita un marcador en el párrafo actual, el que está dentro del recuadro.
 - **Menú**: marcadores, encabezados, tema claro u oscuro, y un campo para ir a un párrafo por su número o para buscar un texto.
@@ -86,17 +84,17 @@ Open English WordNet y Wiktionary: consulte [sus fuentes y su licencia](../dicti
 
 La aplicación encuentra por sí misma la forma de diccionario de una palabra inglesa: *went* → *go*, *wolves* → *wolf*.
 
-Encima del artículo hay enlaces a la misma palabra en diccionarios en línea. Puede cambiarlos en Settings, Dictionary.
+Encima del artículo hay enlaces a la misma palabra en diccionarios en línea. Puede cambiarlos en «Ajustes», «Diccionario».
 
 El diccionario también tiene su propia página: el icono del libro en la página de inicio. Allí puede buscar con `*` en lugar de cualquier grupo
 de letras.
 
 ### Otro diccionario
 
-Puede importar su propio diccionario, también para otro idioma, en Settings, Dictionary. Es un archivo JSON en
+Puede importar su propio diccionario, también para otro idioma, en «Ajustes», «Diccionario». Es un archivo JSON en
 [este formato](../dictionary/dictionary.interface.ts), o un archivo comprimido con archivos de ese tipo. Sustituye al diccionario actual.
 
-Para un idioma distinto del inglés, desactive allí "Use built-in morphology" (usar la morfología integrada) e importe sus propios archivos con
+Para un idioma distinto del inglés, desactive allí «Usar la morfología integrada» e importe sus propios archivos con
 formas de palabras y reglas. Hay ejemplos en [dictionary/morphology](../dictionary/morphology).
 
 ### El diccionario en otros programas
@@ -115,13 +113,13 @@ Extensiones para Chrome que pueden usarlo:
 
 ## Ajustes
 
-- **Appearance** (apariencia): modo claro, oscuro o del sistema, y un tema para cada uno de ellos. Hay temas suaves para lecturas largas.
-- **Book styles** (estilos del libro): tamaños del texto, ancho de la página, fuente, colores y una imagen de fondo de su archivo, con vista previa.
+- **Apariencia**: el idioma de la interfaz, el modo claro, oscuro o del sistema, y un tema para cada uno de ellos. Hay temas suaves para lecturas largas.
+- **Estilos del libro**: tamaños del texto, ancho de la página, fuente, colores y una imagen de fondo de su archivo, con vista previa.
   Se aplican solo a la página de un libro.
-- **Dictionary** (diccionario): importación de un diccionario, formas de palabras, enlaces a diccionarios en línea.
-- **Sync** (sincronización): mantiene la misma posición de lectura en varios dispositivos. Necesita
+- **Diccionario**: importación de un diccionario, formas de palabras, enlaces a diccionarios en línea.
+- **Sincronización**: mantiene la misma posición de lectura en varios dispositivos. Necesita
   [su propio servidor](../sync-service/sp-readme.md) y está desactivada de forma predeterminada.
-- **Other** (otros): la traducción en línea de frases, enlaces a un traductor y a un almacenamiento en la nube en el editor de libros.
+- **Otros**: la traducción en línea de frases, enlaces a un traductor y a un almacenamiento en la nube en el editor de libros.
 
 ## Proyectos relacionados
 

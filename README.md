@@ -110,7 +110,7 @@ Extensions for Chrome that can use it:
 
 ## Settings
 
-- **Appearance**: light, dark or system mode, and a theme for each of them. There are calm themes for long reading.
+- **Appearance**: the language of the interface, light, dark or system mode, and a theme for each of them. There are calm themes for long reading.
 - **Book styles**: text sizes, page width, font, colors and a background image from your file, with a preview. They apply only to the page of
   a book.
 - **Dictionary**: import of a dictionary, word forms, links to online dictionaries.

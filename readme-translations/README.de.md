@@ -27,9 +27,7 @@ Um sie als eigenständige App zu nutzen, wählen Sie im Menü Ihres Browsers „
 
 ## Bücher
 
-Die Oberfläche der App ist englisch, deshalb stehen die Namen der Schaltflächen und Bereiche hier so wie in der App.
-
-"Import book" (Buch importieren) auf der Startseite öffnet eine oder mehrere Dateien auf einmal:
+„Buch importieren“ auf der Startseite öffnet eine oder mehrere Dateien auf einmal:
 
 | Format | Was Sie erhalten |
 | --- | --- |
@@ -44,9 +42,9 @@ Er stammt aus den ursprünglichen EPUB-Dateien.
 
 Das Menü eines Buches auf der Startseite enthält:
 
-- **Edit** (Bearbeiten): Titel, Überschriften, Lesezeichen und Übersetzung.
-- **Export** (Exportieren): speichert das Buch mit seinen Lesezeichen und seiner Übersetzung in einer `.book.json`-Datei.
-- **Delete** (Löschen): Vorher wird eine Kopie des Buches in eine Datei exportiert.
+- **Bearbeiten**: Titel, Überschriften, Lesezeichen und Übersetzung.
+- **Exportieren**: speichert das Buch mit seinen Lesezeichen und seiner Übersetzung in einer `.book.json`-Datei.
+- **Löschen**: Vorher wird eine Kopie des Buches in eine Datei exportiert.
 
 > **Bewahren Sie Kopien Ihrer Bücher auf.** Sie existieren nur in Ihrem Browser und verschwinden, wenn Sie die Daten der Website löschen.
 > Exportieren Sie die Bücher, die Ihnen wichtig sind; mit denselben Dateien können Sie sie auf ein anderes Gerät übertragen.
@@ -55,16 +53,16 @@ Das Menü eines Buches auf der Startseite enthält:
 
 Ein Buch aus einer `.txt`-, `.epub`- oder `.fb2`-Datei hat zunächst keine Übersetzung. So fügen Sie sie hinzu:
 
-1. Wählen Sie im Menü des Buches "Edit", dann "Export for translation" (Für die Übersetzung exportieren). Sie erhalten ein Word-Dokument.
+1. Wählen Sie im Menü des Buches „Bearbeiten“, dann „Für die Übersetzung exportieren“. Sie erhalten ein Word-Dokument.
 2. Übersetzen Sie das Dokument mit einem beliebigen Dienst, der die Formatierung beibehält, zum Beispiel im Google Übersetzer unter
-   „Dokumente“. Das Symbol in der Kopfzeile des Editors öffnet ihn. Diesen Link können Sie unter Settings, Other ändern.
-3. Wählen Sie "Import translation" (Übersetzung importieren), wählen Sie das übersetzte Dokument aus und speichern Sie das Buch.
+   „Dokumente“. Das Symbol in der Kopfzeile des Editors öffnet ihn. Diesen Link können Sie unter „Einstellungen“, „Sonstiges“ ändern.
+3. Wählen Sie „Übersetzung importieren“, wählen Sie das übersetzte Dokument aus und speichern Sie das Buch.
 
 ## Lesen
 
 - **Übersetzung**: Klicken Sie auf einen Satz. Die Übersetzungsschaltfläche in der Kopfzeile blendet die Übersetzung des ganzen Textes ein
   oder aus. Ein Satz ohne Übersetzung erhält ein Symbol, das seine Online-Übersetzung in einem neuen Tab öffnet. Den Dienst und die Sprachen
-  können Sie unter Settings, Other ändern; dort lässt sich das Symbol auch ausschalten.
+  können Sie unter „Einstellungen“, „Sonstiges“ ändern; dort lässt sich das Symbol auch ausschalten.
 - **Wörterbuch**: Klicken Sie auf ein Wort. Auf einem schmalen Bildschirm doppelklicken Sie darauf.
 - **Lesezeichen**: Der Stern setzt oder entfernt ein Lesezeichen am aktuellen Absatz, dem mit dem Rahmen.
 - **Menü**: Lesezeichen, Überschriften, helles oder dunkles Design und ein Feld, um über die Nummer zu einem Absatz zu springen oder einen Text
@@ -87,17 +85,17 @@ Open English WordNet und Wiktionary erstellt: siehe [Quellen und Lizenz](../dict
 
 Die App findet die Grundform eines englischen Wortes selbst: *went* → *go*, *wolves* → *wolf*.
 
-Über dem Eintrag stehen Links zum selben Wort in Online-Wörterbüchern. Sie können sie unter Settings, Dictionary ändern.
+Über dem Eintrag stehen Links zum selben Wort in Online-Wörterbüchern. Sie können sie unter „Einstellungen“, „Wörterbuch“ ändern.
 
 Das Wörterbuch hat auch eine eigene Seite: das Buchsymbol auf der Startseite. Dort können Sie bei der Suche `*` anstelle beliebiger
 Buchstaben verwenden.
 
 ### Ein anderes Wörterbuch
 
-Unter Settings, Dictionary können Sie ein eigenes Wörterbuch importieren, auch für eine andere Sprache. Es ist eine JSON-Datei in
+Unter „Einstellungen“, „Wörterbuch“ können Sie ein eigenes Wörterbuch importieren, auch für eine andere Sprache. Es ist eine JSON-Datei in
 [diesem Format](../dictionary/dictionary.interface.ts) oder ein Archiv mit solchen Dateien. Es ersetzt das vorhandene Wörterbuch.
 
-Für eine andere Sprache als Englisch schalten Sie dort "Use built-in morphology" (Eingebaute Morphologie verwenden) aus und importieren Sie
+Für eine andere Sprache als Englisch schalten Sie dort „Eingebaute Morphologie verwenden“ aus und importieren Sie
 eigene Dateien mit Wortformen und Regeln. Beispiele finden Sie in [dictionary/morphology](../dictionary/morphology).
 
 ### Das Wörterbuch in anderen Programmen
@@ -116,13 +114,13 @@ Chrome-Erweiterungen, die das nutzen können:
 
 ## Einstellungen
 
-- **Appearance** (Erscheinungsbild): heller, dunkler oder Systemmodus und ein Design für jeden davon. Es gibt ruhige Designs für langes Lesen.
-- **Book styles** (Buchstile): Textgrößen, Seitenbreite, Schriftart, Farben und ein Hintergrundbild aus Ihrer Datei, mit Vorschau.
+- **Erscheinungsbild**: die Sprache der Oberfläche, heller, dunkler oder Systemmodus und ein Design für jeden davon. Es gibt ruhige Designs für langes Lesen.
+- **Buchstile**: Textgrößen, Seitenbreite, Schriftart, Farben und ein Hintergrundbild aus Ihrer Datei, mit Vorschau.
   Sie gelten nur für die Seite eines Buches.
-- **Dictionary** (Wörterbuch): Import eines Wörterbuchs, Wortformen, Links zu Online-Wörterbüchern.
-- **Sync** (Synchronisierung): hält die Leseposition auf mehreren Geräten gleich. Dafür brauchen Sie einen
+- **Wörterbuch**: Import eines Wörterbuchs, Wortformen, Links zu Online-Wörterbüchern.
+- **Synchronisierung**: hält die Leseposition auf mehreren Geräten gleich. Dafür brauchen Sie einen
   [eigenen Server](../sync-service/sp-readme.md); standardmäßig ist sie ausgeschaltet.
-- **Other** (Sonstiges): die Online-Übersetzung von Sätzen, Links zu einem Übersetzer und einem Cloud-Speicher im Buch-Editor.
+- **Sonstiges**: die Online-Übersetzung von Sätzen, Links zu einem Übersetzer und einem Cloud-Speicher im Buch-Editor.
 
 ## Verwandte Projekte
 

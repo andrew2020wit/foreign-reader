@@ -27,9 +27,7 @@ Pour l'utiliser comme une application à part, choisissez « Installer » ou « 
 
 ## Livres
 
-L'interface de l'application est en anglais : les noms des boutons et des sections sont donc donnés ici tels qu'ils y apparaissent.
-
-"Import book" (importer un livre), sur la page d'accueil, ouvre un ou plusieurs fichiers à la fois :
+« Importer un livre », sur la page d'accueil, ouvre un ou plusieurs fichiers à la fois :
 
 | Format | Ce que vous obtenez |
 | --- | --- |
@@ -44,9 +42,9 @@ il provient des fichiers EPUB d'origine.
 
 Le menu d'un livre sur la page d'accueil contient :
 
-- **Edit** (modifier) : le titre du livre, les titres des chapitres, les signets et la traduction.
-- **Export** (exporter) : enregistre le livre dans un fichier `.book.json`, avec ses signets et sa traduction.
-- **Delete** (supprimer) : une copie du livre est d'abord exportée dans un fichier.
+- **Modifier** : le titre du livre, les titres des chapitres, les signets et la traduction.
+- **Exporter** : enregistre le livre dans un fichier `.book.json`, avec ses signets et sa traduction.
+- **Supprimer** : une copie du livre est d'abord exportée dans un fichier.
 
 > **Gardez des copies de vos livres.** Ils n'existent que dans votre navigateur et disparaissent si vous effacez les données du site. Exportez
 > les livres qui comptent pour vous ; les mêmes fichiers permettent de les transférer sur un autre appareil.
@@ -55,16 +53,16 @@ Le menu d'un livre sur la page d'accueil contient :
 
 Un livre issu d'un fichier `.txt`, `.epub` ou `.fb2` n'a pas de traduction au départ. Pour l'ajouter :
 
-1. Dans le menu du livre, choisissez "Edit", puis "Export for translation" (exporter pour la traduction). Vous obtenez un document Word.
+1. Dans le menu du livre, choisissez « Modifier », puis « Exporter pour la traduction ». Vous obtenez un document Word.
 2. Traduisez le document avec n'importe quel service qui conserve la mise en forme, par exemple Google Traduction, « Documents ». L'icône dans
-   l'en-tête de l'éditeur l'ouvre. Vous pouvez changer ce lien dans Settings, Other.
-3. Choisissez "Import translation" (importer la traduction), sélectionnez le document traduit et enregistrez le livre.
+   l'en-tête de l'éditeur l'ouvre. Vous pouvez changer ce lien dans « Réglages », « Autres ».
+3. Choisissez « Importer la traduction », sélectionnez le document traduit et enregistrez le livre.
 
 ## Lecture
 
 - **Traduction** : cliquez sur une phrase. Le bouton de traduction dans l'en-tête affiche ou masque la traduction de tout le texte.
   Une phrase sans traduction reçoit une icône qui ouvre sa traduction en ligne dans un nouvel onglet. Vous pouvez changer le service et les
-  langues, ou désactiver l'icône, dans Settings, Other.
+  langues, ou désactiver l'icône, dans « Réglages », « Autres ».
 - **Dictionnaire** : cliquez sur un mot. Sur un écran étroit, double-cliquez dessus.
 - **Signets** : l'étoile ajoute ou retire un signet sur le paragraphe actuel, celui qui est encadré.
 - **Menu** : les signets, les titres, le thème clair ou sombre, et un champ pour aller à un paragraphe par son numéro ou pour chercher un texte.
@@ -86,17 +84,17 @@ partir d'Open English WordNet et de Wiktionary : voir [ses sources et sa licence
 
 L'application trouve elle-même la forme de base d'un mot anglais : *went* → *go*, *wolves* → *wolf*.
 
-Au-dessus de l'article se trouvent des liens vers le même mot dans des dictionnaires en ligne. Vous pouvez les changer dans Settings, Dictionary.
+Au-dessus de l'article se trouvent des liens vers le même mot dans des dictionnaires en ligne. Vous pouvez les changer dans « Réglages », « Dictionnaire ».
 
 Le dictionnaire a aussi sa propre page : l'icône de livre sur la page d'accueil. Vous pouvez y chercher avec `*` à la place de n'importe quelles
 lettres.
 
 ### Un autre dictionnaire
 
-Vous pouvez importer votre propre dictionnaire, y compris pour une autre langue, dans Settings, Dictionary. C'est un fichier JSON dans
+Vous pouvez importer votre propre dictionnaire, y compris pour une autre langue, dans « Réglages », « Dictionnaire ». C'est un fichier JSON dans
 [ce format](../dictionary/dictionary.interface.ts), ou une archive contenant de tels fichiers. Il remplace le dictionnaire actuel.
 
-Pour une langue autre que l'anglais, désactivez-y "Use built-in morphology" (utiliser la morphologie intégrée) et importez vos propres fichiers
+Pour une langue autre que l'anglais, désactivez-y « Utiliser la morphologie intégrée » et importez vos propres fichiers
 de formes de mots et de règles. Des exemples se trouvent dans [dictionary/morphology](../dictionary/morphology).
 
 ### Le dictionnaire dans d'autres programmes
@@ -115,13 +113,13 @@ Extensions pour Chrome qui peuvent l'utiliser :
 
 ## Réglages
 
-- **Appearance** (apparence) : mode clair, sombre ou système, et un thème pour chacun d'eux. Il existe des thèmes reposants pour les longues lectures.
-- **Book styles** (styles du livre) : tailles du texte, largeur de la page, police, couleurs et une image de fond tirée de votre fichier, avec un
+- **Apparence** : la langue de l'interface, le mode clair, sombre ou système, et un thème pour chacun d'eux. Il existe des thèmes reposants pour les longues lectures.
+- **Styles du livre** : tailles du texte, largeur de la page, police, couleurs et une image de fond tirée de votre fichier, avec un
   aperçu. Ils s'appliquent uniquement à la page d'un livre.
-- **Dictionary** (dictionnaire) : importation d'un dictionnaire, formes de mots, liens vers des dictionnaires en ligne.
-- **Sync** (synchronisation) : garde la même position de lecture sur plusieurs appareils. Elle nécessite
+- **Dictionnaire** : importation d'un dictionnaire, formes de mots, liens vers des dictionnaires en ligne.
+- **Synchronisation** : garde la même position de lecture sur plusieurs appareils. Elle nécessite
   [votre propre serveur](../sync-service/sp-readme.md) et elle est désactivée par défaut.
-- **Other** (autres) : la traduction en ligne des phrases, les liens vers un traducteur et un espace de stockage en ligne dans l'éditeur de livres.
+- **Autres** : la traduction en ligne des phrases, les liens vers un traducteur et un espace de stockage en ligne dans l'éditeur de livres.
 
 ## Projets associés
 

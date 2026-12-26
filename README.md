@@ -44,7 +44,7 @@ it comes from the original EPUB files.
 
 The menu of a book on the home page has:
 
-- **Edit**: the title, headers, bookmarks and translation.
+- **Edit**: the title, the languages of the book and of its translation, headers, bookmarks and translation.
 - **Export**: saves the book to a `.book.json` file, with its bookmarks, translation and reading position.
 - **Delete**: a copy of the book is exported to a file first.
 

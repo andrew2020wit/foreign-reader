@@ -46,7 +46,7 @@ il provient des fichiers EPUB d'origine.
 
 Le menu d'un livre sur la page d'accueil contient :
 
-- **Modifier** : le titre du livre, les titres des chapitres, les signets et la traduction.
+- **Modifier** : le titre du livre, les langues du livre et de la traduction, les titres des chapitres, les signets et la traduction.
 - **Exporter** : enregistre le livre dans un fichier `.book.json`, avec ses signets, sa traduction et la position de lecture.
 - **Supprimer** : une copie du livre est d'abord exportée dans un fichier.
 

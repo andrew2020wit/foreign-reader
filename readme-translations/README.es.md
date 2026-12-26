@@ -46,7 +46,7 @@ procede de los archivos EPUB originales.
 
 El menú de un libro en la página de inicio contiene:
 
-- **Editar**: el título, los encabezados, los marcadores y la traducción.
+- **Editar**: el título, los idiomas del libro y de la traducción, los encabezados, los marcadores y la traducción.
 - **Exportar**: guarda el libro en un archivo `.book.json`, con sus marcadores, su traducción y la posición de lectura.
 - **Eliminar**: antes se exporta una copia del libro a un archivo.
 

@@ -46,7 +46,7 @@ Er stammt aus den ursprünglichen EPUB-Dateien.
 
 Das Menü eines Buches auf der Startseite enthält:
 
-- **Bearbeiten**: Titel, Überschriften, Lesezeichen und Übersetzung.
+- **Bearbeiten**: Titel, Sprachen des Buches und der Übersetzung, Überschriften, Lesezeichen und Übersetzung.
 - **Exportieren**: speichert das Buch mit seinen Lesezeichen, seiner Übersetzung und der Leseposition in einer `.book.json`-Datei.
 - **Löschen**: Vorher wird eine Kopie des Buches in eine Datei exportiert.
 

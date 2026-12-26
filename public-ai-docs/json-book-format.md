@@ -79,6 +79,7 @@ Top level:
 | `headers` | Write `[]` if none | Table of contents |
 | `markedItems` | Write `[]` if none | Bookmarks of the user: array of paragraph ids |
 | `images` | No | Images between paragraphs |
+| `position` | No | Paragraph where the user stopped reading. Leave it out in a new book |
 
 Other fields, for example `description` in older files, are ignored and are lost when the app exports the book.
 
@@ -139,11 +140,21 @@ Array of `{ "id": number, "images": [...] }`. The images stand **before** the pa
 - A wrong image is skipped without a message, the rest of the book is imported.
 - An image is not a paragraph and takes no number in `content`.
 
+### `position`
+
+The reading position: the `id` of the paragraph where the user stopped, for example `"position": 120`. The app writes it at the export and opens the book there after
+the import.
+
+- Leave it out in a new book: then the book opens at the beginning. The app does the same when it exports a book that is not started.
+- Keep it when you edit an existing book.
+- It must be an integer from 0 to `content.length - 1`. With a wrong value the book is imported without a message and opens at the beginning.
+
 ## Book id
 
 - Any not empty string, unique for each book. The app itself uses the current time in milliseconds: `"1731143343145"`. Letters, digits and hyphens are
   safe too. Do not use `/`, `?`, `#` or `%`: the id is a part of the page address.
-- **An import of a book with an id that is already in the library replaces that book** and sets the reading position to the beginning.
+- **An import of a book with an id that is already in the library replaces that book**, its reading position too: the new one is
+  [`position`](#position) from the file, or the beginning if the file does not have it.
 - When you edit a book, keep its id. When you make a separate copy, for example with another language of translation, give it a new one.
 - Without an `id` the app creates a new one at each import, so a repeated import adds a second copy.
 
@@ -168,7 +179,7 @@ Do not write a long book in one answer. Translate it in parts, save each part as
 
 ## How to edit a book
 
-Ask the user for a fresh file: "Export" in the menu of the book on the home page. It has the current bookmarks and translation. A book can be tens of
+Ask the user for a fresh file: "Export" in the menu of the book on the home page. It has the current bookmarks, translation and reading position. A book can be tens of
 megabytes, so read and change it with a script, not as a whole.
 
 | Change | What else must be changed |
@@ -176,13 +187,13 @@ megabytes, so read and change it with a script, not as a whole.
 | Correct a sentence or its translation | Nothing |
 | Add or change translations | Nothing |
 | Split, join, add or delete a **sentence** | The keys of all the following sentences of the same paragraph |
-| Add, delete, split, join or move a **paragraph** | The `id` of all the following paragraphs, all their keys in `translation`, and the ids in `headers`, `markedItems` and `images` |
+| Add, delete, split, join or move a **paragraph** | The `id` of all the following paragraphs, all their keys in `translation`, the ids in `headers`, `markedItems` and `images`, and `position` |
 
-For the last row it is safer to do all in one script: first attach the translation, header, bookmark and images to each paragraph, then change
-the list, and then number everything again.
+For the last row it is safer to do all in one script: first attach the translation, header, bookmark, images and the mark of the position to each paragraph, then
+change the list, and then number everything again. If the paragraph of the position is deleted, use the next one that is left, or the last one.
 
-An import sets the reading position to the beginning. Tell the user to remember the number of the paragraph: it is in the header of the book page, and a field in
-the menu goes to it.
+An import sets the reading position from the file, also when the user has read further since the export. So ask the user not to read the book until the new
+file is imported.
 
 If only a translation is needed, the user can do it without JSON: "Edit" in the menu of the book, then "Export for translation" and "Import translation".
 This way keeps the position.
@@ -236,6 +247,7 @@ check(headerIds.every(isParagraph), 'headers: there is no paragraph with such an
 check(isSorted(headerIds), 'headers are not sorted or have the same id twice');
 check(markedItems.every(isParagraph), 'markedItems: there is no paragraph with such an id');
 check(isSorted(markedItems), 'markedItems are not sorted or have the same id twice');
+check(book.position === undefined || isParagraph(book.position), 'position: there is no paragraph with such an id');
 
 for (const { id, images } of book.images ?? []) {
   check(isParagraph(id) || id === book.content.length, `images: wrong place ${id}`);

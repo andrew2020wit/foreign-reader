@@ -10,6 +10,8 @@ export interface IBook {
   markedItems: IBookParagraph['id'][];
   headers: IBookHeader[];
   images?: IBookImages[];
+  /** The paragraph where the user stopped reading. The beginning of the book when it is missing or wrong. */
+  position?: IBookParagraph['id'];
 }
 
 export interface IBookParagraph {

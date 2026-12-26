@@ -1,0 +1,1 @@
+function r(e){try{return new TextDecoder(`utf-8`,{fatal:!0}).decode(e).normalize(`NFC`)}catch{return new TextDecoder(`ibm866`).decode(e)}}export{r as t};

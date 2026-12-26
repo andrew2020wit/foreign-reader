@@ -1,3 +1,19 @@
+- 2026.12.26 7.28.6 a book opens exactly where you stopped, more reliable import and search.
+    - Reading: a book opens at the same place on the screen, not only at the same paragraph, also after a change of the window width.
+    - Reading: the app asks the browser not to delete your books. Firefox shows a question about it.
+    - Reading: the end of a book is not hidden behind the toolbar of a phone browser, `Esc` closes the dictionary popup.
+    - Search in a book: it finds phrases that are in two sentences, and tells when there is no such text after the current paragraph.
+    - Import of EPUB: chapters are not lost any more. If the file itself does not have some of them, a message names them. To get the lost
+      chapters of a book that you already have, import its file again.
+    - Import: soft hyphens inside words are removed, and an ellipsis does not leave a line with only a punctuation mark.
+    - Import: clear messages for protected (DRM), damaged and password-protected files, and for books, dictionaries and morphology rules with
+      wrong fields.
+    - Dictionary: better order of suggestions, Back and Forward of the browser show the previous words, a click on the same word in a book
+      opens it again, copied words with soft hyphens are found.
+    - Links to online dictionaries: wrong lines are shown in the settings, and all the links can be removed.
+    - Position sync: the address of the server must start with `http://` or `https://`, a slash at its end does not matter.
+    - Fixes: books with a dot in the id open without the Internet, notifications are not too bright in dark themes, a message when the list of
+      books cannot be read.
 - 2026.12.26 7.27.0 more information in books and dictionaries, safer import and export.
     - Books: the export keeps the reading position, and the import opens the book there.
     - Books: a book has the languages of its text and translation, for example for screen readers. They come from EPUB and FB2, and you can

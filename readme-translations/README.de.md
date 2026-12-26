@@ -4,8 +4,8 @@
 
 > Dies ist eine Übersetzung. Maßgeblich ist das [englische Dokument](../README.md); bei Abweichungen gilt der englische Text.
 
-Eine Web-App zum Lesen von Büchern in einer Fremdsprache, mit einer Übersetzung jedes Satzes und einem Wörterbuch zur Hand. Für den
-persönlichen Gebrauch ist sie kostenlos.
+Die beste Web-App zum Lesen von Büchern in einer Fremdsprache. Mit optionaler Übersetzung jedes Satzes und integriertem Wörterbuch.
+Für den persönlichen Gebrauch ist sie kostenlos.
 
 **[Foreign Reader öffnen](https://andrew2020wit.github.io/foreign-reader/)** | [Video](https://youtu.be/A9d6I1Und40) (eine ältere Version) | [Änderungsverlauf](../changelog.md)
 

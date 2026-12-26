@@ -4,8 +4,8 @@
 
 > Este documento es una traducción. El documento principal es la [versión en inglés](../README.md); si hay diferencias, prevalece esta última.
 
-Una aplicación web para leer libros en un idioma extranjero, con la traducción de cada frase y un diccionario a mano. Es gratuita para uso
-personal.
+La mejor aplicación web para leer libros en un idioma extranjero. Con traducción opcional de cada frase y un diccionario integrado.
+Es gratuita para uso personal.
 
 **[Abrir Foreign Reader](https://andrew2020wit.github.io/foreign-reader/)** | [Vídeo](https://youtu.be/A9d6I1Und40) (una versión anterior) | [Historial de cambios](../changelog.md)
 

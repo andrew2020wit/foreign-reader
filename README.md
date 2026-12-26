@@ -2,8 +2,8 @@
 
 **English** | [Русский](readme-translations/README.ru.md) | [Українська](readme-translations/README.uk.md) | [Deutsch](readme-translations/README.de.md) | [Français](readme-translations/README.fr.md) | [Español](readme-translations/README.es.md)
 
-A web application for reading books in a foreign language, with a translation of every sentence and a dictionary at hand. It is free for
-personal use.
+The best web application for reading books in a foreign language. With an optional translation of every sentence and a built-in dictionary.
+It is free for personal use.
 
 **[Open Foreign Reader](https://andrew2020wit.github.io/foreign-reader/)** | [Video](https://youtu.be/A9d6I1Und40) (an older version) | [Changelog](changelog.md)
 

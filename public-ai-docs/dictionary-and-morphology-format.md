@@ -186,6 +186,8 @@ A sample for English: [morphology.json](../dictionary/morphology/morphology.json
 | `pattern` | Yes | The letters that must be there. Plain text, not a regular expression |
 | `replace` | Yes | What to put in place of `pattern`, `""` to delete it |
 
+When a rule has no whole number in `index` or no text in `pattern` or `replace`, the file is not imported.
+
 A rule works if the word has exactly `pattern` at the place `index`. Then `pattern` is replaced and the rest of the word stays.
 
 - For an ending, `index` is minus the length of `pattern`: `"ces"` → `-3`. *lápices* → *lápiz*.

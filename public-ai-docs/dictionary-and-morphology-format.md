@@ -122,7 +122,9 @@ Definition:
 ### Rules
 
 - All texts are plain: HTML and Markdown are not interpreted.
-- Terms are saved in lower case. Terms that differ only in case or in spaces at the ends (`Polish` and `polish`) are joined into one with the articles
+- Write each term as it is spelled: `Haus`, `Polish`. The search ignores the case, and the article shows the spelling from the file. The search
+  suggestions and "See also" are in lower case.
+- Terms that differ only in case or in spaces at the ends (`Polish` and `polish`) are joined into one with the articles
   of both, in the order of the file.
 - Accents are not removed: `lápiz` and `lapiz` are different terms. Write them in the Unicode form NFC, as most books do.
 - Do not add regular forms as separate terms, that is the work of the morphology.

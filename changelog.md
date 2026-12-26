@@ -1,3 +1,16 @@
+- 2026.12.26 7.29.4 better splitting into sentences, more words found in the dictionary, smaller books with repeated images.
+    - Import: a sentence ends after a closing quote of any language: «Иди!», „Geh!“, »Geh!«, « Va ! ». A quote or an apostrophe inside a
+      sentence does not split it. The books that you already have stay as they are.
+    - Import of EPUB: headers and covers are found when the paths in the file are in another case or with backslashes, and when one of its two tables
+      of contents is empty.
+    - Import: Japanese, Korean and old Mac text files are read correctly.
+    - Import of a translation: any Word document works, and an empty paragraph does not lose the translation of a line.
+    - Dictionary: words and phrases are found with any apostrophe, hyphen, accent, space or line break in them.
+    - Search in a book: the same for apostrophes, hyphens and accents, don't finds don’t.
+    - An image that a book has several times is saved only once, also in the exported file. The format of a book has a new optional section
+      `imageContents`, see `book-interface`.
+    - Fixes: bookmarks changed in two tabs, the position is saved again after an error, opened translations do not get into another book, the
+      dictionary is not called empty while it is loading.
 - 2026.12.26 7.28.6 a book opens exactly where you stopped, more reliable import and search.
     - Reading: a book opens at the same place on the screen, not only at the same paragraph, also after a change of the window width.
     - Reading: the app asks the browser not to delete your books. Firefox shows a question about it.

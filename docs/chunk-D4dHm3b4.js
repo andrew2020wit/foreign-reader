@@ -1,4 +1,4 @@
-import{d as Xo}from"./chunk-Q1tRKo5h.js";import{At as P,Mr as p,ct as Ge,k as c}from"./main-RXL23JUC.js";var S=(()=>{class t{constructor(){this.builtInMorphologyStorageKey=`use-built-in-morphology`,this.localStorageService=p(c),this.builtInMorphologyIsUsed=Ge(this.localStorageService.getString(this.builtInMorphologyStorageKey)!==`false`),this.isBuiltInMorphologyUsed=this.builtInMorphologyIsUsed.asReadonly()}useBuiltInMorphology(o){this.localStorageService.setString(this.builtInMorphologyStorageKey,`${o}`),this.builtInMorphologyIsUsed.set(o)}static{this.ɵfac=function(i){return new(i||t)}}static{this.ɵprov=P({token:t,factory:t.ɵfac,providedIn:`root`})}}return t})();var e=`%%pattern%%`;var g=`
+import{d as Xo}from"./chunk-F8lRawUP.js";import{Ir as p,N as c,Pt as P,ft as Ge}from"./main-WZN4TECO.js";var x=(()=>{class t{constructor(){this.builtInMorphologyStorageKey=`use-built-in-morphology`,this.localStorageService=p(c),this.builtInMorphologyIsUsed=Ge(this.localStorageService.getString(this.builtInMorphologyStorageKey)!==`false`),this.isBuiltInMorphologyUsed=this.builtInMorphologyIsUsed.asReadonly()}useBuiltInMorphology(o){this.localStorageService.setString(this.builtInMorphologyStorageKey,`${o}`),this.builtInMorphologyIsUsed.set(o)}static{this.ɵfac=function(i){return new(i||t)}}static{this.ɵprov=P({token:t,factory:t.ɵfac,providedIn:`root`})}}return t})();function b(t){return encodeURIComponent(t.replace(new RegExp(`\\p{Surrogate}`,`gu`),`�`))}var e=`%%pattern%%`;var m=`
 [Et] https://www.etymonline.com/search?type=all&q=${e}
 [Ld] https://www.ldoceonline.com/dictionary/${e}
 [Cm] https://dictionary.cambridge.org/dictionary/english/${e}
@@ -17,4 +17,4 @@ import{d as Xo}from"./chunk-Q1tRKo5h.js";import{At as P,Mr as p,ct as Ge,k as c}
 [Co] https://www.collinsdictionary.com/dictionary/english/%%pattern%%
 [W] https://en.wiktionary.org/wiki/%%pattern%%
 [G] https://translate.google.com/details?sl=en&tl=ru&text=%%pattern%%&op=translate
-`}static{this.ɵfac=function(i){return new(i||t)}}static{this.ɵprov=P({token:t,factory:t.ɵfac,providedIn:`root`})}}return t})();export{l as a,g as i,S as n,e as r,L as t};
+`}static{this.ɵfac=function(i){return new(i||t)}}static{this.ɵprov=P({token:t,factory:t.ɵfac,providedIn:`root`})}}return t})();export{m as a,l as i,b as n,x as o,e as r,L as t};

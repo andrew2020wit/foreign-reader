@@ -1,3 +1,5 @@
+- 2026.12.26 guides for AI agents, see `public-ai-docs`: your agent can create and translate books, make dictionaries and files with word forms,
+  or write your own position sync server.
 - 2026.12.26 7.22.0 images in books.
     - Import of images and covers from EPUB and FB2. To get the images of a book that you already have, import its file again.
     - The format of a book has a new optional section `images`, see `book-interface`.

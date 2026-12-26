@@ -96,9 +96,9 @@ Other fields, for example `description` in older files, are ignored and are lost
 Array of paragraphs `{ "id": number, "text": string[] }` in the reading order.
 
 - **The `id` of a paragraph must be equal to its index in `content`**: 0, 1, 2 and so on, without gaps. The reading position,
-  bookmarks, headers, images and translation all rely on it.
+  bookmarks, headers, images and translation all rely on it. A file with other ids is refused, and the message names the first wrong one.
 - `text` is an array of sentences. A sentence is the unit of translation: the reader clicks it and sees the translation of all of it.
-- `text` is required in every paragraph. It can be an empty array: the paragraph is then shown as an empty line.
+- `text` is required in every paragraph, a file without it is refused. It can be an empty array: the paragraph is then shown as an empty line.
 - The text is plain. HTML and Markdown are not interpreted: the reader would see the tags.
 - The app puts a space between sentences, so write them without spaces at the ends.
 - `\n` inside a sentence is shown as a line break. Use it only if the break matters, as in a poem.

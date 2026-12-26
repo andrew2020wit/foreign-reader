@@ -29,12 +29,22 @@ export class SyncPositionService {
   }
 
   private loadFromLocalStorage(): void {
-    const url = (localStorage.getItem(this.syncUrlLocalStorageKey) || '')?.trim() || '';
+    // The path of the request starts with a slash, so the ones at the end of the address are extra
+    const url = (localStorage.getItem(this.syncUrlLocalStorageKey) || '').trim().replace(/\/+$/, '');
 
     this.syncPositionServiceUrl = url;
 
     const isOn = !!(localStorage.getItem(this.syncIsOnStorageKey) || '')?.trim();
 
-    this.isOn.set(!!url && isOn);
+    // A request to any other address would go to the site of the app
+    this.isOn.set(isHttpUrl(url) && isOn);
   }
+}
+
+/**
+ * Whether the text is an absolute `http(s)` URL. The slashes are required: `new URL()` accepts `https:example.com`,
+ * but in `href` it is an address on this site.
+ */
+function isHttpUrl(text: string): boolean {
+  return /^https?:\/\//i.test(text) && URL.canParse(text);
 }

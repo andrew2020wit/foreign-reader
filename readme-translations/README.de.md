@@ -122,6 +122,17 @@ Chrome-Erweiterungen, die das nutzen können:
   [eigenen Server](../sync-service/sp-readme.md); standardmäßig ist sie ausgeschaltet.
 - **Sonstiges**: die Online-Übersetzung von Sätzen, Links zu einem Übersetzer und einem Cloud-Speicher im Buch-Editor.
 
+## Ihr eigener KI-Agent
+
+Ein KI-Agent oder KI-Chat kann Bücher, Wörterbücher und andere Dateien für die App erstellen. Geben Sie ihm die Anleitung für Ihre Aufgabe
+als Kontext: Hängen Sie die Datei an oder senden Sie einen Link darauf. Die Anleitungen sind auf Englisch.
+
+| Anleitung | Was der Agent damit tun kann |
+| --- | --- |
+| [JSON-Buch](../public-ai-docs/json-book-format.md) | Ein Buch erstellen, bearbeiten oder eine Übersetzung hinzufügen |
+| [Wörterbuch und Morphologie](../public-ai-docs/dictionary-and-morphology-format.md) | Ein Wörterbuch erstellen, ebenso Dateien mit Wortformen für eine andere Sprache als Englisch |
+| [Synchronisierung der Position](../public-ai-docs/position-sync-api.md) | Ihren eigenen Synchronisierungsserver erstellen |
+
 ## Verwandte Projekte
 
 Bücher:

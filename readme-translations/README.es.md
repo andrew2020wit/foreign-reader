@@ -121,6 +121,17 @@ Extensiones para Chrome que pueden usarlo:
   [su propio servidor](../sync-service/sp-readme.md) y está desactivada de forma predeterminada.
 - **Otros**: la traducción en línea de frases, enlaces a un traductor y a un almacenamiento en la nube en el editor de libros.
 
+## Su propio agente de IA
+
+Un agente o un chat de IA puede crear libros, diccionarios y otros archivos para la aplicación. Dele como contexto la guía para su tarea:
+adjunte el archivo o envíe un enlace a él. Las guías están en inglés.
+
+| Guía | Qué puede hacer el agente |
+| --- | --- |
+| [Libro en JSON](../public-ai-docs/json-book-format.md) | Crear un libro, editarlo o añadir una traducción |
+| [Diccionario y morfología](../public-ai-docs/dictionary-and-morphology-format.md) | Crear un diccionario, y también archivos con formas de palabras para un idioma distinto del inglés |
+| [Sincronización de la posición](../public-ai-docs/position-sync-api.md) | Crear su propio servidor de sincronización |
+
 ## Proyectos relacionados
 
 Libros:

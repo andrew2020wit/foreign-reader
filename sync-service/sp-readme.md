@@ -9,3 +9,5 @@ if the last position is bigger than return last position (blockId), otherwise re
 FE go to this position if it is bigger than the current position.
 
 You can set api url in settings.
+
+The full description, with an example of a server: [Position sync API](../public-ai-docs/position-sync-api.md).

@@ -117,6 +117,17 @@ Extensions for Chrome that can use it:
 - **Sync**: keeps the reading position the same on several devices. It needs [your own server](sync-service/sp-readme.md) and is off by default.
 - **Other**: the online translation of sentences, links to a translator and a cloud drive in the book editor.
 
+## Your own AI agent
+
+An AI agent or chat can make books, dictionaries and other files for the app. Give it the guide for your task as context: attach the file
+or send a link to it.
+
+| Guide | What the agent can do with it |
+| --- | --- |
+| [JSON book](public-ai-docs/json-book-format.md) | Create a book, edit it or add a translation |
+| [Dictionary and morphology](public-ai-docs/dictionary-and-morphology-format.md) | Make a dictionary, and files with word forms for a language other than English |
+| [Position sync](public-ai-docs/position-sync-api.md) | Create your own sync server |
+
 ## Related projects
 
 Books:

@@ -58,23 +58,3 @@ export interface IExample {
   translation?: string;
   externalId?: string;
 }
-
-export interface IFavoriteExample {
-  timestamp?: number; // id, must be unique
-  toDoTimestamp?: number;
-  updateTimestamp?: number;
-  term?: string;
-  partOfSpeech?: string;
-  definition?: string;
-  original: string;
-  translation?: string;
-  transcription?: string;
-  level?: string;
-  synonym?: string;
-  antonym?: string;
-  showDetails?: boolean;
-}
-
-export interface IFavoriteExampleCollection {
-  favoriteExamples: IFavoriteExample[]
-}

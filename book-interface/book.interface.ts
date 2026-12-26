@@ -10,6 +10,8 @@ export interface IBook {
   markedItems: IBookParagraph['id'][];
   headers: IBookHeader[];
   images?: IBookImages[];
+  /** Contents of the images that the book has several times, by the ids from `IBookImage.contentId`. */
+  imageContents?: Record<string, string>;
   /** The paragraph where the user stopped reading. The beginning of the book when it is missing or wrong. */
   position?: IBookParagraph['id'];
 }
@@ -32,8 +34,10 @@ export interface IBookImages {
 }
 
 export interface IBookImage {
-  /** Data URL: `data:image/png;base64,…` */
-  content: string;
+  /** Data URL: `data:image/png;base64,…`. It is missing when the image has `contentId`. */
+  content?: string;
+  /** The key of the content in `IBook.imageContents`: a repeated image is saved once. */
+  contentId?: string;
   /** For screen readers and the tooltip. It is empty when the image has no description. */
   name: string;
   /** Own size of the image in pixels. An import measures the images without it. */
@@ -73,6 +77,8 @@ export interface IDBBookHeaders {
 export interface IDBBookImages {
   id: IBook['id'];
   images: IBookImages[];
+  /** Not in the books imported before 7.29.0. */
+  imageContents?: IBook['imageContents'];
 }
 
 export interface IDBTermsList {

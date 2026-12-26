@@ -79,6 +79,7 @@ Top level:
 | `headers` | Write `[]` if none | Table of contents |
 | `markedItems` | Write `[]` if none | Bookmarks of the user: array of paragraph ids |
 | `images` | No | Images between paragraphs |
+| `imageContents` | No | Contents of repeated images. See [Repeated images](#repeated-images) |
 | `position` | No | Paragraph where the user stopped reading. Leave it out in a new book |
 
 A book with a wrong type in `title`, `headers`, `markedItems` or `translation` is refused, and the message names the field and the place of the wrong
@@ -137,13 +138,34 @@ Array of `{ "id": number, "images": [...] }`. The images stand **before** the pa
 
 | Field of an image | Required | Description |
 | --- | --- | --- |
-| `content` | Yes | Data URL: `data:image/png;base64,…`. Any image format that browsers show |
+| `content` | Yes, or `contentId` | Data URL: `data:image/png;base64,…`. Any image format that browsers show |
+| `contentId` | No | Key of the content in `imageContents`, instead of `content` |
 | `name` | Yes | Description for screen readers and the tooltip, `""` if there is none |
 | `width`, `height` | No | Own size in pixels. The app measures the image if they are missing, so leave them out if you do not know them |
 
 - Links like `https://…` are refused: a book must work offline.
 - A wrong image is skipped without a message, the rest of the book is imported.
 - An image is not a paragraph and takes no number in `content`.
+
+#### Repeated images
+
+An image that the book has several times, for example an ornament in every chapter, can be written once, in the object `imageContents` of `book`:
+
+```json
+{
+  "imageContents": { "1": "data:image/png;base64,…" },
+  "images": [
+    { "id": 12, "images": [{ "contentId": "1", "name": "" }] },
+    { "id": 57, "images": [{ "contentId": "1", "name": "" }] }
+  ]
+}
+```
+
+- The keys are any strings, and `contentId` is a string too. An image with a `contentId` that is not in `imageContents` is skipped.
+- Keep `content` in the images that the book has once: the app before version 7.29.0 does not know `imageContents` and skips the images with
+  `contentId`.
+- The app writes repeated images this way at the export, also when the imported file has them in full. The keys can change.
+- It is not required: a book with a full `content` in every image is correct.
 
 ### `position`
 
@@ -270,8 +292,8 @@ check(book.position === undefined || isParagraph(book.position), 'position: ther
 for (const { id, images } of book.images ?? []) {
   check(isParagraph(id) || id === book.content.length, `images: wrong place ${id}`);
   check(
-    images.every(({ content }) => /^data:image\//i.test(content)),
-    `images before ${id}: content is not a data URL of an image`,
+    images.every(({ content, contentId }) => /^data:image\//i.test(content ?? book.imageContents?.[contentId])),
+    `images before ${id}: content or the one from imageContents is not a data URL of an image`,
   );
 }
 

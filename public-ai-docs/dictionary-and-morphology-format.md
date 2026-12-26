@@ -23,6 +23,7 @@ TypeScript types: [dictionary.interface.ts](../dictionary/dictionary.interface.t
 ## How the app finds a word
 
 1. The word is trimmed and changed to lower case. Letters with accents are written as one character (Unicode NFC), so `é` from any book is the same.
+   Typographic hyphens (U+2010, U+2011) become the plain `-`, and any number of spaces and line breaks becomes one space.
 2. If the dictionary has exactly this term, its article is shown. The apostrophes `'`, `’` and `ʼ` are equal here, in the irregular forms and in the
    rules: *don’t* from a book finds the term *don't*. A term with the same apostrophe as in the book goes first.
 3. The app also looks for base forms: first in the irregular forms, then by the rules, in their order. Only the forms that the dictionary has as terms
@@ -132,7 +133,7 @@ not imported, and a message names the term. A missing field or `null` does not s
 - Terms that differ only in case or in spaces at the ends (`Polish` and `polish`) are joined into one with the articles
   of both, in the order of the file.
 - Accents are not removed: `lápiz` and `lapiz` are different terms. Write them in the Unicode form NFC, as most books do.
-- The apostrophe can be any: `'`, `’` or `ʼ`. Do not add the same term with another one.
+- The apostrophe can be any: `'`, `’` or `ʼ`. Do not add the same term with another one. Typographic hyphens are saved as the plain `-`.
 - Do not add regular forms as separate terms, that is the work of the morphology.
 - Write big dictionaries with a script, not by hand. Read them with a script too: the English one takes 19 MB.
 - Check the licence of the source before the dictionary is shared.

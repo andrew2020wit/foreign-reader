@@ -1,3 +1,6 @@
+- 2026.12.26 7.22.0 images in books.
+    - Import of images and covers from EPUB and FB2. To get the images of a book that you already have, import its file again.
+    - The format of a book has a new optional section `images`, see `book-interface`.
 - 2026.12.26 7.21.0 the interface in six languages: English, Russian, Ukrainian, German, French and Spanish.
     - The app takes the language of the browser at first, you can choose another one in Settings, Appearance.
 - 2026.12.26 7.20.0 a big update: new design, easier import of books, an English dictionary out of the box.

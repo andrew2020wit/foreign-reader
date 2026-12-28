@@ -1,3 +1,9 @@
+- 2026.12.28 7.30.0 a translated document can be opened on the home page, a translation can be deleted.
+    - Home page: "Import book" opens translated Word documents (`.docx`) too, also from an archive. The app finds the book by itself and adds
+      the translation, if the book has none yet. A book and its translation can be chosen together.
+    - Home page: a message tells when the book is not in the library, when it already has a translation, and when some lines are not translated.
+    - Book editor: the new button "Delete translation".
+    - Import of a translation: the exported document that is not translated yet is refused.
 - 2026.12.26 7.29.4 better splitting into sentences, more words found in the dictionary, smaller books with repeated images.
     - Import: a sentence ends after a closing quote of any language: «Иди!», „Geh!“, »Geh!«, « Va ! ». A quote or an apostrophe inside a
       sentence does not split it. The books that you already have stay as they are.

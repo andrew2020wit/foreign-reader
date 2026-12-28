@@ -37,6 +37,7 @@ To have it as a separate application, use "Install" or "Add to Home screen" in t
 | `.epub` | The text with images and the table of contents |
 | `.fb2` | The text with notes and images, and the titles of chapters |
 | `.book.json` | A book of Foreign Reader: the text, images, headers, bookmarks, translation and reading position |
+| `.docx` | A translation for a book that you already have, see "How to add a translation" |
 | `.zip`, `.gz`, `.tar` | All books from the archive |
 
 The books that the app offers are also in the folder [books](books). Some of them have unreadable text at the beginning:
@@ -59,6 +60,9 @@ A book from a `.txt`, `.epub` or `.fb2` file has no translation at first. To add
 2. Translate the document in any service that keeps the format, for example in Google Translate, "Documents". The icon in the header of the
    editor opens it. You can change this link in Settings, Other.
 3. Choose "Import translation", select the translated document and save the book.
+
+You can also open the translated document with "Import book" on the home page: the app finds the book by itself and adds the translation, if
+the book has none yet. "Delete translation" in the editor removes the translation from the book.
 
 ## Reading
 

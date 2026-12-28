@@ -39,6 +39,7 @@ Um sie als eigenständige App zu nutzen, wählen Sie im Menü Ihres Browsers „
 | `.epub` | Den Text mit Bildern und das Inhaltsverzeichnis |
 | `.fb2` | Den Text mit Anmerkungen und Bildern und die Kapitelüberschriften |
 | `.book.json` | Ein Buch von Foreign Reader: Text, Bilder, Überschriften, Lesezeichen, Übersetzung und Leseposition |
+| `.docx` | Eine Übersetzung für ein Buch, das Sie schon haben, siehe „So fügen Sie eine Übersetzung hinzu“ |
 | `.zip`, `.gz`, `.tar` | Alle Bücher aus dem Archiv |
 
 Die Bücher, die die App anbietet, liegen auch im Ordner [books](../books). Einige davon enthalten am Anfang unlesbaren Text:
@@ -61,6 +62,9 @@ Ein Buch aus einer `.txt`-, `.epub`- oder `.fb2`-Datei hat zunächst keine Über
 2. Übersetzen Sie das Dokument mit einem beliebigen Dienst, der die Formatierung beibehält, zum Beispiel im Google Übersetzer unter
    „Dokumente“. Das Symbol in der Kopfzeile des Editors öffnet ihn. Diesen Link können Sie unter „Einstellungen“, „Sonstiges“ ändern.
 3. Wählen Sie „Übersetzung importieren“, wählen Sie das übersetzte Dokument aus und speichern Sie das Buch.
+
+Sie können das übersetzte Dokument auch mit „Buch importieren“ auf der Startseite öffnen: Die App findet das Buch selbst und fügt die
+Übersetzung hinzu, wenn es noch keine hat. „Übersetzung löschen“ im Editor entfernt die Übersetzung aus dem Buch.
 
 ## Lesen
 

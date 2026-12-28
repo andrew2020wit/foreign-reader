@@ -39,6 +39,7 @@ Para tenerla como una aplicación independiente, use «Instalar» o «Añadir a 
 | `.epub` | El texto con las imágenes y el índice |
 | `.fb2` | El texto con las notas y las imágenes, y los títulos de los capítulos |
 | `.book.json` | Un libro de Foreign Reader: el texto, las imágenes, los encabezados, los marcadores, la traducción y la posición de lectura |
+| `.docx` | Una traducción para un libro que ya tiene, véase «Cómo añadir una traducción» |
 | `.zip`, `.gz`, `.tar` | Todos los libros del archivo comprimido |
 
 Los libros que ofrece la aplicación también están en la carpeta [books](../books). Algunos tienen texto ilegible al principio:
@@ -61,6 +62,9 @@ Un libro de un archivo `.txt`, `.epub` o `.fb2` no tiene traducción al principi
 2. Traduzca el documento en cualquier servicio que conserve el formato, por ejemplo en el Traductor de Google, «Documentos». Lo abre el icono
    de la cabecera del editor. Puede cambiar este enlace en «Ajustes», «Otros».
 3. Elija «Importar traducción», seleccione el documento traducido y guarde el libro.
+
+También puede abrir el documento traducido con «Importar libro» en la página de inicio: la aplicación encuentra el libro y añade la
+traducción, si todavía no tiene ninguna. «Eliminar traducción» en el editor quita la traducción del libro.
 
 ## Lectura
 

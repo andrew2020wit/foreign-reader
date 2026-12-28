@@ -224,7 +224,7 @@ An import sets the reading position from the file, also when the user has read f
 file is imported.
 
 If only a translation is needed, the user can do it without JSON: "Edit" in the menu of the book, then "Export for translation" and "Import translation".
-This way keeps the position.
+"Import book" on the home page takes the translated document too, if the book has no translation yet. This way keeps the position.
 
 ## Check a book
 

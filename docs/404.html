@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en" data-theme="classic">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Foreign Reader</title>
+    <base href="/foreign-reader/"/>
+    <meta name="author" content="Andrii Faurash"/>
+    <meta name="keywords" content="Foreign Reader, Learn language"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <script>
+      // Sets the theme before the first paint. The keys and default values are the same as in `themes.const.ts`
+      (function () {
+        try {
+          var mode = localStorage.getItem('theme-mode') || 'light';
+          var isDark =
+            mode === 'dark' || (mode === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+
+          document.documentElement.dataset.theme = isDark
+            ? localStorage.getItem('theme-dark') || 'azure-dark'
+            : localStorage.getItem('theme-light') || 'classic';
+        } catch (error) {
+          // The storage is not available: the default theme stays
+        }
+      })();
+    </script>
+    <link rel="icon" type="image/x-icon" href="favicon.ico"/>
+    <link rel="manifest" href="manifest.webmanifest"/>
+    <meta name="theme-color" content="#f2f2f2"/>
+  <link rel="stylesheet" href="styles-YHBQDXQT.css"></head>
+  <body>
+    <app-root> Loading... </app-root>
+    <noscript>Please enable JavaScript to continue using this application.</noscript>
+  <script src="main-FROYB7AO.js" type="module"></script></body>
+</html>

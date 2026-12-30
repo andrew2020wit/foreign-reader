@@ -1,3 +1,4 @@
+- 2026.12.30 7.30.2 home page: the button "Import book" is less prominent.
 - 2026.12.28 7.30.1 a translated document can be opened on the home page, a translation can be deleted.
     - Home page: "Import book" opens translated Word documents (`.docx`) too, also from an archive. The app finds the book by itself and adds
       the translation, if the book has none yet. A book and its translation can be chosen together.
